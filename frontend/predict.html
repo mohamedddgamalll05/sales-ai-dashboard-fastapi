@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Prediction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">Sales AI Dashboard</div>
+  <div class="nav-links">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html" class="active">AI Insights</a>
+    <a href="profile.html">Profile</a>
+    <a href="login.html" onclick="localStorage.removeItem('user');localStorage.removeItem('token')">Logout</a>
+  </div>
+</nav>
+
+<main class="page">
+  <div class="card predict-card">
+    <h2>Demand Forecast</h2>
+    <p class="subtitle">Predict expected units per invoice for a product, customer segment and month.</p>
+    <p id="modelInfo" class="subtitle"></p>
+
+    <form id="predictForm" class="form">
+      <div class="form-row">
+        <label for="itemSelect">Item</label>
+        <select id="itemSelect" name="item" required></select>
+      </div>
+      <div class="form-row">
+        <label for="segmentSelect">Customer segment</label>
+        <select id="segmentSelect" name="customer_segment" required></select>
+      </div>
+      <div class="form-row">
+        <label for="monthSelect">Month</label>
+        <select id="monthSelect" name="month" required><option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option><option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option></select>
+      </div>
+      <button type="submit" class="btn primary">Forecast</button>
+    </form>
+
+    <div id="result" class="msg"></div>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

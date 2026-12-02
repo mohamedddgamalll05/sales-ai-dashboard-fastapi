@@ -1,0 +1,1501 @@
+invoice_no,invoice_type,date,customer,customer_segment,item,category,quantity,sales_price,amount
+10314,Invoice,2023-01-01,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,216,5.13,1108.08
+10633,Invoice,2023-01-01,Customer 022,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,39,29.51,1150.89
+10622,Invoice,2023-01-03,Customer 047,Supermarket,EAS Label Sheet,Security,74,9.25,684.5
+11078,Invoice,2023-01-03,Customer 017,Independent Store,Colored Paper Roll,Paper Rolls,14,25.74,360.36
+10105,Invoice,2023-01-04,Customer 034,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,22,20.48,450.56
+10132,Invoice,2023-01-04,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,22,23.88,525.36
+11314,Invoice,2023-01-06,Customer 041,Hypermarket Chain,Colored Paper Roll,Paper Rolls,41,21.63,886.83
+10004,Invoice,2023-01-06,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,8,45.18,361.44
+10130,Invoice,2023-01-07,Customer 006,Wholesaler,POS Display Stand,Displays,1,154.1,154.1
+10687,Invoice,2023-01-07,Customer 006,Wholesaler,Colored Paper Roll,Paper Rolls,18,21.21,381.78
+10157,Invoice,2023-01-07,Customer 032,Hypermarket Chain,EAS Security Tag,Security,306,3.03,927.18
+11294,Invoice,2023-01-08,Customer 053,Supermarket,EAS Security Tag,Security,142,3.24,460.08
+11141,Invoice,2023-01-08,Customer 003,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,13,31.33,407.29
+10323,Invoice,2023-01-08,Customer 027,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,56,20.15,1128.4
+11491,Invoice,2023-01-09,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,146,8.74,1276.04
+10527,Invoice,2023-01-09,Customer 027,Supermarket,POS Display Stand,Displays,4,165.28,661.12
+11439,Invoice,2023-01-10,Customer 026,Independent Store,EAS Label Sheet,Security,41,9.82,402.62
+11319,Invoice,2023-01-10,Customer 055,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,31,19.58,606.98
+10797,Invoice,2023-01-10,Customer 059,Independent Store,EAS Security Tag,Security,74,3.6,266.4
+10572,Invoice,2023-01-10,Customer 020,Supermarket,POS Display Stand,Displays,7,173.71,1215.97
+11040,Invoice,2023-01-11,Customer 052,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,102,18.7,1907.4
+10555,Invoice,2023-01-12,Customer 007,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,97,27.92,2708.24
+10663,Invoice,2023-01-12,Customer 049,Independent Store,EAS Security Tag,Security,67,3.45,231.15
+10259,Invoice,2023-01-13,Customer 014,Wholesaler,EAS Security Tag,Security,247,2.9,716.3
+10831,Invoice,2023-01-13,Customer 043,Independent Store,EAS Security Tag,Security,70,3.45,241.5
+10750,Invoice,2023-01-14,Customer 016,Wholesaler,POS Display Stand,Displays,5,155.11,775.55
+11120,Invoice,2023-01-14,Customer 026,Independent Store,EAS Security Tag,Security,70,3.51,245.7
+10734,Invoice,2023-01-16,Customer 019,Wholesaler,POS Display Stand,Displays,5,149.06,745.3
+11054,Invoice,2023-01-16,Customer 017,Independent Store,POS Display Stand,Displays,3,179.2,537.6
+11136,Invoice,2023-01-16,Customer 028,Wholesaler,Colored Paper Roll,Paper Rolls,24,21.7,520.8
+11304,Invoice,2023-01-16,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,12,32.47,389.64
+10435,Invoice,2023-01-16,Customer 006,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,57,26.65,1519.05
+11250,Invoice,2023-01-16,Customer 028,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,57,27.44,1564.08
+11035,Invoice,2023-01-16,Customer 019,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,54,27.75,1498.5
+10705,Invoice,2023-01-17,Customer 019,Wholesaler,EAS Label Sheet,Security,93,8.3,771.9
+10027,Invoice,2023-01-17,Customer 054,Supermarket,Barcode Labels 1000pc,Labels,18,41.27,742.86
+11389,Invoice,2023-01-18,Customer 030,Supermarket,EAS Security Tag,Security,178,3.38,601.64
+10935,Invoice,2023-01-18,Customer 058,Hypermarket Chain,Colored Paper Roll,Paper Rolls,41,21.68,888.88
+10100,Invoice,2023-01-19,Customer 016,Wholesaler,EAS Label Sheet,Security,111,8.55,949.05
+10954,Invoice,2023-01-19,Customer 046,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,71,18.26,1296.46
+10036,Invoice,2023-01-19,Customer 030,Supermarket,EAS Label Sheet,Security,85,9.2,782.0
+11226,Invoice,2023-01-20,Customer 032,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,97,18.04,1749.88
+11183,Invoice,2023-01-21,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,30,37.29,1118.7
+11177,Invoice,2023-01-22,Customer 019,Wholesaler,EAS Security Tag,Security,182,3.02,549.64
+11356,Invoice,2023-01-23,Customer 059,Independent Store,Barcode Labels 1000pc,Labels,11,44.33,487.63
+10065,Invoice,2023-01-24,Customer 052,Hypermarket Chain,Price Gun Labels,Labels,219,5.27,1154.13
+10462,Invoice,2023-01-24,Customer 033,Hypermarket Chain,POS Display Stand,Displays,12,156.02,1872.24
+10219,Invoice,2023-01-24,Customer 016,Wholesaler,POS Display Stand,Displays,2,154.1,308.2
+10581,Invoice,2023-01-25,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,22.24,867.36
+11309,Invoice,2023-01-27,Customer 004,Supermarket,EAS Security Tag,Security,149,3.24,482.76
+11080,Invoice,2023-01-27,Customer 002,Wholesaler,POS Display Stand,Displays,9,150.2,1351.8
+11401,Invoice,2023-01-27,Customer 056,Hypermarket Chain,Price Gun Labels,Labels,212,5.2,1102.4
+10753,Invoice,2023-01-27,Customer 058,Hypermarket Chain,Colored Paper Roll,Paper Rolls,30,21.56,646.8
+10811,Invoice,2023-01-27,Customer 010,Hypermarket Chain,Price Gun Labels,Labels,186,5.16,959.76
+11497,Invoice,2023-01-28,Customer 042,Wholesaler,Colored Paper Roll,Paper Rolls,21,21.6,453.6
+11090,Invoice,2023-01-28,Customer 026,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,13,32.84,426.92
+11094,Invoice,2023-01-28,Customer 029,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,17,32.18,547.06
+11474,Invoice,2023-01-28,Customer 026,Independent Store,POS Display Stand,Displays,2,175.8,351.6
+10637,Invoice,2023-01-29,Customer 026,Independent Store,EAS Security Tag,Security,83,3.52,292.16
+11187,Invoice,2023-01-29,Customer 050,Wholesaler,Colored Paper Roll,Paper Rolls,29,21.86,633.94
+10666,Invoice,2023-01-29,Customer 014,Wholesaler,EAS Label Sheet,Security,104,8.58,892.32
+11301,Invoice,2023-01-30,Customer 049,Independent Store,EAS Security Tag,Security,65,3.59,233.35
+10661,Invoice,2023-01-31,Customer 041,Hypermarket Chain,POS Display Stand,Displays,8,159.39,1275.12
+11101,Invoice,2023-01-31,Customer 021,Independent Store,POS Display Stand,Displays,1,182.07,182.07
+11147,Invoice,2023-02-01,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,206,5.2,1071.2
+10332,Invoice,2023-02-01,Customer 011,Independent Store,Barcode Labels 1000pc,Labels,7,46.15,323.05
+11361,Invoice,2023-02-02,Customer 020,Supermarket,Price Gun Labels,Labels,117,5.67,663.39
+10331,Invoice,2023-02-03,Customer 037,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,78,17.58,1371.24
+10681,Invoice,2023-02-03,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,143,8.7,1244.1
+11257,Invoice,2023-02-04,Customer 021,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,20,21.02,420.4
+10476,Invoice,2023-02-05,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,77,28.18,2169.86
+10897,Invoice,2023-02-06,Customer 020,Supermarket,Price Gun Labels,Labels,98,5.54,542.92
+10288,Invoice,2023-02-06,Customer 032,Hypermarket Chain,Barcode Labels 1000pc,Labels,29,40.22,1166.38
+10048,Invoice,2023-02-06,Customer 017,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,25,21.42,535.5
+10655,Invoice,2023-02-06,Customer 017,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,21,32.84,689.64
+11375,Invoice,2023-02-07,Customer 034,Independent Store,Colored Paper Roll,Paper Rolls,9,25.65,230.85
+11065,Invoice,2023-02-07,Customer 021,Independent Store,EAS Label Sheet,Security,35,10.02,350.7
+11317,Invoice,2023-02-08,Customer 054,Supermarket,EAS Security Tag,Security,165,3.2,528.0
+10073,Invoice,2023-02-08,Customer 038,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,54,27.98,1510.92
+11426,Invoice,2023-02-08,Customer 003,Independent Store,EAS Label Sheet,Security,30,10.2,306.0
+10862,Invoice,2023-02-08,Customer 023,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,90,28.64,2577.6
+11266,Invoice,2023-02-09,Customer 010,Hypermarket Chain,POS Display Stand,Displays,9,159.89,1439.01
+11327,Invoice,2023-02-09,Customer 035,Wholesaler,Colored Paper Roll,Paper Rolls,33,20.94,691.02
+11222,Invoice,2023-02-09,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,15,20.69,310.35
+10107,Invoice,2023-02-10,Customer 049,Independent Store,Colored Paper Roll,Paper Rolls,8,24.6,196.8
+10298,Invoice,2023-02-10,Customer 029,Independent Store,EAS Security Tag,Security,87,3.48,302.76
+10588,Invoice,2023-02-11,Customer 043,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,31,21.2,657.2
+10171,Invoice,2023-02-11,Customer 056,Hypermarket Chain,Barcode Labels 1000pc,Labels,34,40.3,1370.2
+10703,Invoice,2023-02-12,Customer 002,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,58,26.83,1556.14
+11172,Invoice,2023-02-12,Customer 047,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,50,29.68,1484.0
+11303,Invoice,2023-02-12,Customer 055,Supermarket,Barcode Labels 1000pc,Labels,14,41.44,580.16
+11096,Invoice,2023-02-13,Customer 026,Independent Store,EAS Security Tag,Security,69,3.41,235.29
+10821,Invoice,2023-02-13,Customer 005,Supermarket,EAS Label Sheet,Security,84,9.63,808.92
+10376,Invoice,2023-02-13,Customer 016,Wholesaler,Colored Paper Roll,Paper Rolls,35,21.27,744.45
+10139,Invoice,2023-02-14,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,69,28.8,1987.2
+11190,Invoice,2023-02-14,Customer 018,Hypermarket Chain,EAS Label Sheet,Security,162,8.92,1445.04
+11232,Invoice,2023-02-15,Customer 009,Hypermarket Chain,EAS Security Tag,Security,342,3.16,1080.72
+10898,Invoice,2023-02-15,Customer 007,Hypermarket Chain,Colored Paper Roll,Paper Rolls,37,21.94,811.78
+11240,Invoice,2023-02-15,Customer 052,Hypermarket Chain,Barcode Labels 1000pc,Labels,33,38.76,1279.08
+10242,Invoice,2023-02-16,Customer 060,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,16,31.59,505.44
+10875,Invoice,2023-02-16,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,41,22.13,907.33
+11328,Invoice,2023-02-16,Customer 029,Independent Store,Colored Paper Roll,Paper Rolls,10,25.08,250.8
+11208,Invoice,2023-02-16,Customer 059,Independent Store,Barcode Labels 1000pc,Labels,3,45.28,135.84
+10865,Invoice,2023-02-16,Customer 059,Independent Store,EAS Security Tag,Security,69,3.4,234.6
+10203,Invoice,2023-02-17,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,22,43.11,948.42
+11143,Invoice,2023-02-17,Customer 044,Supermarket,POS Display Stand,Displays,2,167.6,335.2
+10459,Invoice,2023-02-18,Customer 031,Supermarket,Colored Paper Roll,Paper Rolls,16,23.2,371.2
+10235,Invoice,2023-02-18,Customer 008,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,25,21.24,531.0
+10029,Invoice,2023-02-19,Customer 016,Wholesaler,Barcode Labels 1000pc,Labels,18,38.48,692.64
+11105,Invoice,2023-02-20,Customer 012,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,58,27.22,1578.76
+10584,Invoice,2023-02-20,Customer 052,Hypermarket Chain,EAS Label Sheet,Security,163,9.0,1467.0
+11427,Invoice,2023-02-20,Customer 024,Wholesaler,Price Gun Labels,Labels,146,5.02,732.92
+10994,Invoice,2023-02-20,Customer 019,Wholesaler,Price Gun Labels,Labels,170,5.15,875.5
+10539,Invoice,2023-02-21,Customer 023,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,119,18.74,2230.06
+10268,Invoice,2023-02-21,Customer 009,Hypermarket Chain,EAS Security Tag,Security,340,3.14,1067.6
+10542,Invoice,2023-02-21,Customer 003,Independent Store,Barcode Labels 1000pc,Labels,9,43.86,394.74
+10727,Invoice,2023-02-21,Customer 034,Independent Store,Barcode Labels 1000pc,Labels,5,44.86,224.3
+10560,Invoice,2023-02-22,Customer 018,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,103,18.13,1867.39
+11166,Invoice,2023-02-22,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,51,22.21,1132.71
+10086,Invoice,2023-02-22,Customer 004,Supermarket,Barcode Labels 1000pc,Labels,9,41.88,376.92
+10474,Invoice,2023-02-22,Customer 002,Wholesaler,EAS Label Sheet,Security,117,8.67,1014.39
+10923,Invoice,2023-02-23,Customer 015,Independent Store,EAS Label Sheet,Security,42,9.71,407.82
+10480,Invoice,2023-02-24,Customer 043,Independent Store,EAS Security Tag,Security,78,3.47,270.66
+11061,Invoice,2023-02-24,Customer 014,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,88,17.98,1582.24
+11370,Invoice,2023-02-24,Customer 011,Independent Store,Barcode Labels 1000pc,Labels,12,44.76,537.12
+10847,Invoice,2023-02-24,Customer 009,Hypermarket Chain,Barcode Labels 1000pc,Labels,25,40.67,1016.75
+10489,Invoice,2023-02-25,Customer 013,Independent Store,Barcode Labels 1000pc,Labels,11,45.07,495.77
+11023,Invoice,2023-02-26,Customer 039,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,43,29.5,1268.5
+11373,Invoice,2023-02-26,Customer 040,Independent Store,Barcode Labels 1000pc,Labels,3,45.52,136.56
+10812,Invoice,2023-02-26,Customer 043,Independent Store,Barcode Labels 1000pc,Labels,10,44.31,443.1
+10899,Invoice,2023-02-27,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,32,22.2,710.4
+10657,Invoice,2023-02-27,Customer 035,Wholesaler,Colored Paper Roll,Paper Rolls,33,21.59,712.47
+10005,Invoice,2023-02-27,Customer 048,Wholesaler,Barcode Labels 1000pc,Labels,26,38.39,998.14
+10136,Invoice,2023-02-27,Customer 050,Wholesaler,Barcode Labels 1000pc,Labels,21,37.48,787.08
+11421,Invoice,2023-02-27,Customer 059,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,31,20.89,647.59
+10443,Invoice,2023-02-28,Customer 024,Wholesaler,POS Display Stand,Displays,5,154.81,774.05
+10472,Invoice,2023-03-01,Customer 007,Hypermarket Chain,EAS Label Sheet,Security,188,8.81,1656.28
+10020,Invoice,2023-03-02,Customer 004,Supermarket,Colored Paper Roll,Paper Rolls,24,23.6,566.4
+10096,Invoice,2023-03-03,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,53,22.2,1176.6
+11089,Invoice,2023-03-04,Customer 022,Supermarket,Barcode Labels 1000pc,Labels,20,41.48,829.6
+10063,Invoice,2023-03-05,Customer 022,Supermarket,POS Display Stand,Displays,9,173.78,1564.02
+11385,Invoice,2023-03-05,Customer 051,Wholesaler,Price Gun Labels,Labels,171,5.02,858.42
+11367,Invoice,2023-03-05,Customer 008,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,26,20.65,536.9
+10306,Invoice,2023-03-07,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,13,32.63,424.19
+10010,Invoice,2023-03-07,Customer 007,Hypermarket Chain,Barcode Labels 1000pc,Labels,35,39.6,1386.0
+11213,Invoice,2023-03-07,Customer 045,Hypermarket Chain,Colored Paper Roll,Paper Rolls,47,22.38,1051.86
+10280,Invoice,2023-03-07,Customer 047,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,53,29.52,1564.56
+11005,Invoice,2023-03-08,Customer 060,Independent Store,Price Gun Labels,Labels,66,6.11,403.26
+10204,Invoice,2023-03-09,Customer 003,Independent Store,EAS Security Tag,Security,91,3.55,323.05
+10915,Invoice,2023-03-09,Customer 028,Wholesaler,EAS Security Tag,Security,232,3.03,702.96
+10739,Invoice,2023-03-09,Customer 060,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,10,32.68,326.8
+10634,Invoice,2023-03-11,Customer 046,Wholesaler,EAS Label Sheet,Security,159,8.44,1341.96
+11246,Invoice,2023-03-11,Customer 025,Wholesaler,Barcode Labels 1000pc,Labels,30,38.86,1165.8
+10056,Invoice,2023-03-11,Customer 039,Supermarket,EAS Label Sheet,Security,80,9.2,736.0
+10418,Invoice,2023-03-12,Customer 051,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,72,27.51,1980.72
+10952,Invoice,2023-03-12,Customer 041,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,21.51,838.89
+10992,Invoice,2023-03-13,Customer 003,Independent Store,Barcode Labels 1000pc,Labels,11,44.19,486.09
+10372,Invoice,2023-03-13,Customer 021,Independent Store,Barcode Labels 1000pc,Labels,7,46.06,322.42
+10409,Invoice,2023-03-13,Customer 010,Hypermarket Chain,POS Display Stand,Displays,9,157.12,1414.08
+10717,Invoice,2023-03-14,Customer 032,Hypermarket Chain,Price Gun Labels,Labels,237,5.2,1232.4
+10257,Invoice,2023-03-14,Customer 044,Supermarket,EAS Security Tag,Security,191,3.2,611.2
+10675,Invoice,2023-03-14,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,28,32.17,900.76
+10653,Invoice,2023-03-15,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,186,8.95,1664.7
+10586,Invoice,2023-03-15,Customer 044,Supermarket,Barcode Labels 1000pc,Labels,13,41.17,535.21
+10910,Invoice,2023-03-16,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,16,23.47,375.52
+10477,Invoice,2023-03-16,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,26,20.74,539.24
+10211,Invoice,2023-03-17,Customer 030,Supermarket,Barcode Labels 1000pc,Labels,20,41.72,834.4
+10122,Invoice,2023-03-17,Customer 045,Hypermarket Chain,Colored Paper Roll,Paper Rolls,40,21.94,877.6
+11297,Invoice,2023-03-17,Customer 030,Supermarket,EAS Label Sheet,Security,120,9.53,1143.6
+11399,Invoice,2023-03-18,Customer 028,Wholesaler,Colored Paper Roll,Paper Rolls,40,21.29,851.6
+10329,Invoice,2023-03-18,Customer 029,Independent Store,Colored Paper Roll,Paper Rolls,13,24.91,323.83
+10991,Invoice,2023-03-18,Customer 001,Hypermarket Chain,POS Display Stand,Displays,9,161.48,1453.32
+10809,Invoice,2023-03-18,Customer 055,Supermarket,EAS Security Tag,Security,206,3.36,692.16
+10161,Invoice,2023-03-19,Customer 033,Hypermarket Chain,Barcode Labels 1000pc,Labels,37,39.12,1447.44
+11324,Invoice,2023-03-19,Customer 028,Wholesaler,Price Gun Labels,Labels,173,5.24,906.52
+10049,Invoice,2023-03-20,Customer 023,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,139,18.86,2621.54
+11149,Invoice,2023-03-21,Customer 005,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,81,19.97,1617.57
+11158,Invoice,2023-03-21,Customer 033,Hypermarket Chain,Colored Paper Roll,Paper Rolls,49,22.01,1078.49
+10589,Invoice,2023-03-22,Customer 052,Hypermarket Chain,EAS Security Tag,Security,338,3.0,1014.0
+10550,Invoice,2023-03-22,Customer 013,Independent Store,POS Display Stand,Displays,3,176.18,528.54
+10776,Invoice,2023-03-23,Customer 011,Independent Store,Barcode Labels 1000pc,Labels,11,44.88,493.68
+10135,Invoice,2023-03-24,Customer 060,Independent Store,EAS Label Sheet,Security,36,9.89,356.04
+11451,Invoice,2023-03-25,Customer 024,Wholesaler,EAS Security Tag,Security,262,2.9,759.8
+11271,Invoice,2023-03-25,Customer 039,Supermarket,POS Display Stand,Displays,4,165.41,661.64
+11416,Invoice,2023-03-25,Customer 003,Independent Store,Price Gun Labels,Labels,68,6.04,410.72
+10195,Invoice,2023-03-26,Customer 051,Wholesaler,EAS Security Tag,Security,245,3.0,735.0
+11444,Invoice,2023-03-26,Customer 050,Wholesaler,EAS Security Tag,Security,246,3.05,750.3
+10044,Invoice,2023-03-26,Customer 028,Wholesaler,EAS Label Sheet,Security,108,8.27,893.16
+11072,Invoice,2023-03-27,Customer 003,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,30,20.7,621.0
+10060,Invoice,2023-03-27,Customer 048,Wholesaler,Price Gun Labels,Labels,182,5.18,942.76
+10699,Invoice,2023-03-28,Customer 050,Wholesaler,EAS Security Tag,Security,274,2.99,819.26
+10064,Invoice,2023-03-28,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,12,25.13,301.56
+10700,Invoice,2023-03-28,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,18,32.79,590.22
+11446,Invoice,2023-03-29,Customer 052,Hypermarket Chain,Colored Paper Roll,Paper Rolls,42,21.9,919.8
+10434,Invoice,2023-03-29,Customer 053,Supermarket,Colored Paper Roll,Paper Rolls,20,23.0,460.0
+10493,Invoice,2023-03-29,Customer 002,Wholesaler,Colored Paper Roll,Paper Rolls,31,20.61,638.91
+10482,Invoice,2023-03-29,Customer 037,Wholesaler,Colored Paper Roll,Paper Rolls,30,20.85,625.5
+11218,Invoice,2023-03-29,Customer 023,Hypermarket Chain,POS Display Stand,Displays,10,159.02,1590.2
+10220,Invoice,2023-03-31,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,72,27.24,1961.28
+11146,Invoice,2023-03-31,Customer 028,Wholesaler,POS Display Stand,Displays,8,153.55,1228.4
+10844,Invoice,2023-03-31,Customer 050,Wholesaler,Barcode Labels 1000pc,Labels,33,37.73,1245.09
+10303,Invoice,2023-03-31,Customer 039,Supermarket,EAS Security Tag,Security,198,3.37,667.26
+10605,Invoice,2023-04-01,Customer 041,Hypermarket Chain,POS Display Stand,Displays,13,155.11,2016.43
+10497,Invoice,2023-04-01,Customer 038,Wholesaler,EAS Security Tag,Security,308,3.06,942.48
+11349,Invoice,2023-04-01,Customer 017,Independent Store,EAS Security Tag,Security,68,3.41,231.88
+10390,Invoice,2023-04-03,Customer 002,Wholesaler,Price Gun Labels,Labels,185,5.21,963.85
+10253,Invoice,2023-04-04,Customer 049,Independent Store,Colored Paper Roll,Paper Rolls,6,24.91,149.46
+10919,Invoice,2023-04-04,Customer 023,Hypermarket Chain,POS Display Stand,Displays,16,161.11,2577.76
+11286,Invoice,2023-04-04,Customer 047,Supermarket,EAS Security Tag,Security,189,3.19,602.91
+11364,Invoice,2023-04-04,Customer 042,Wholesaler,POS Display Stand,Displays,4,154.78,619.12
+11068,Invoice,2023-04-05,Customer 001,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,129,18.35,2367.15
+10682,Invoice,2023-04-05,Customer 032,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,88,27.47,2417.36
+10521,Invoice,2023-04-05,Customer 004,Supermarket,Price Gun Labels,Labels,138,5.53,763.14
+11278,Invoice,2023-04-06,Customer 020,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,69,19.6,1352.4
+10557,Invoice,2023-04-07,Customer 054,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,68,20.1,1366.8
+10032,Invoice,2023-04-07,Customer 017,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,22,21.24,467.28
+10141,Invoice,2023-04-07,Customer 038,Wholesaler,Colored Paper Roll,Paper Rolls,37,20.64,763.68
+11287,Invoice,2023-04-08,Customer 003,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,29,31.65,917.85
+11382,Invoice,2023-04-09,Customer 021,Independent Store,EAS Security Tag,Security,90,3.45,310.5
+11205,Invoice,2023-04-14,Customer 041,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,94,27.87,2619.78
+10327,Invoice,2023-04-14,Customer 033,Hypermarket Chain,Price Gun Labels,Labels,256,5.28,1351.68
+10344,Invoice,2023-04-14,Customer 017,Independent Store,Colored Paper Roll,Paper Rolls,13,24.68,320.84
+11000,Invoice,2023-04-15,Customer 014,Wholesaler,Price Gun Labels,Labels,174,4.97,864.78
+10715,Invoice,2023-04-15,Customer 044,Supermarket,EAS Label Sheet,Security,113,9.57,1081.41
+10221,Invoice,2023-04-15,Customer 052,Hypermarket Chain,POS Display Stand,Displays,11,157.43,1731.73
+10068,Invoice,2023-04-15,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,30,37.11,1113.3
+10448,Invoice,2023-04-16,Customer 007,Hypermarket Chain,EAS Security Tag,Security,362,3.05,1104.1
+11049,Invoice,2023-04-16,Customer 008,Independent Store,EAS Security Tag,Security,92,3.56,327.52
+11270,Invoice,2023-04-16,Customer 048,Wholesaler,EAS Label Sheet,Security,143,8.58,1226.94
+11281,Invoice,2023-04-17,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,58,20.23,1173.34
+11083,Invoice,2023-04-17,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,26,37.67,979.42
+10928,Invoice,2023-04-18,Customer 032,Hypermarket Chain,POS Display Stand,Displays,13,154.05,2002.65
+10251,Invoice,2023-04-19,Customer 003,Independent Store,EAS Label Sheet,Security,55,10.08,554.4
+11082,Invoice,2023-04-19,Customer 037,Wholesaler,POS Display Stand,Displays,8,148.7,1189.6
+10410,Invoice,2023-04-20,Customer 003,Independent Store,Barcode Labels 1000pc,Labels,6,43.78,262.68
+10762,Invoice,2023-04-21,Customer 014,Wholesaler,Price Gun Labels,Labels,196,4.95,970.2
+10340,Invoice,2023-04-21,Customer 033,Hypermarket Chain,EAS Security Tag,Security,388,3.0,1164.0
+10353,Invoice,2023-04-21,Customer 060,Independent Store,POS Display Stand,Displays,1,175.16,175.16
+11119,Invoice,2023-04-22,Customer 020,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,44,29.56,1300.64
+10170,Invoice,2023-04-22,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,25,37.89,947.25
+10310,Invoice,2023-04-23,Customer 026,Independent Store,Barcode Labels 1000pc,Labels,10,45.19,451.9
+10505,Invoice,2023-04-24,Customer 020,Supermarket,POS Display Stand,Displays,4,167.42,669.68
+10324,Invoice,2023-04-24,Customer 007,Hypermarket Chain,EAS Label Sheet,Security,187,8.57,1602.59
+11084,Invoice,2023-04-24,Customer 017,Independent Store,Price Gun Labels,Labels,63,5.98,376.74
+11465,Invoice,2023-04-24,Customer 027,Supermarket,Colored Paper Roll,Paper Rolls,21,23.43,492.03
+10970,Invoice,2023-04-25,Customer 053,Supermarket,Price Gun Labels,Labels,150,5.48,822.0
+10069,Invoice,2023-04-25,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,70,19.43,1360.1
+10508,Invoice,2023-04-25,Customer 042,Wholesaler,EAS Label Sheet,Security,121,8.38,1013.98
+11268,Invoice,2023-04-26,Customer 044,Supermarket,Barcode Labels 1000pc,Labels,24,42.49,1019.76
+10671,Invoice,2023-04-26,Customer 049,Independent Store,EAS Label Sheet,Security,44,9.93,436.92
+10829,Invoice,2023-04-29,Customer 031,Supermarket,EAS Security Tag,Security,192,3.3,633.6
+10692,Invoice,2023-04-29,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,63,27.9,1757.7
+10833,Invoice,2023-04-29,Customer 019,Wholesaler,Colored Paper Roll,Paper Rolls,39,21.49,838.11
+10494,Invoice,2023-04-29,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,23,32.09,738.07
+10236,Invoice,2023-04-30,Customer 035,Wholesaler,Price Gun Labels,Labels,180,4.96,892.8
+10355,Invoice,2023-04-30,Customer 016,Wholesaler,EAS Security Tag,Security,266,2.96,787.36
+10525,Invoice,2023-05-01,Customer 017,Independent Store,POS Display Stand,Displays,2,176.56,353.12
+10053,Invoice,2023-05-01,Customer 039,Supermarket,EAS Security Tag,Security,180,3.26,586.8
+10461,Invoice,2023-05-02,Customer 015,Independent Store,POS Display Stand,Displays,4,183.45,733.8
+11159,Invoice,2023-05-02,Customer 001,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,117,18.2,2129.4
+10309,Invoice,2023-05-03,Customer 032,Hypermarket Chain,EAS Security Tag,Security,339,3.04,1030.56
+11194,Invoice,2023-05-03,Customer 046,Wholesaler,Price Gun Labels,Labels,170,5.1,867.0
+10958,Invoice,2023-05-04,Customer 002,Wholesaler,EAS Security Tag,Security,279,2.9,809.1
+10305,Invoice,2023-05-04,Customer 021,Independent Store,POS Display Stand,Displays,2,176.89,353.78
+10018,Invoice,2023-05-05,Customer 048,Wholesaler,Colored Paper Roll,Paper Rolls,34,21.37,726.58
+10369,Invoice,2023-05-05,Customer 047,Supermarket,EAS Security Tag,Security,203,3.25,659.75
+10214,Invoice,2023-05-06,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,19,43.41,824.79
+11450,Invoice,2023-05-06,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,44,22.22,977.68
+10599,Invoice,2023-05-07,Customer 034,Independent Store,POS Display Stand,Displays,4,182.16,728.64
+11398,Invoice,2023-05-07,Customer 013,Independent Store,EAS Label Sheet,Security,32,9.74,311.68
+10281,Invoice,2023-05-07,Customer 024,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,64,27.79,1778.56
+10902,Invoice,2023-05-08,Customer 045,Hypermarket Chain,POS Display Stand,Displays,5,153.68,768.4
+10271,Invoice,2023-05-08,Customer 029,Independent Store,Colored Paper Roll,Paper Rolls,8,24.91,199.28
+10702,Invoice,2023-05-08,Customer 060,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,26,21.09,548.34
+10266,Invoice,2023-05-09,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,26,37.73,980.98
+10843,Invoice,2023-05-09,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,52,21.35,1110.2
+10732,Invoice,2023-05-09,Customer 054,Supermarket,POS Display Stand,Displays,2,171.56,343.12
+10270,Invoice,2023-05-09,Customer 011,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,32.48,617.12
+10117,Invoice,2023-05-10,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,27,32.12,867.24
+11300,Invoice,2023-05-10,Customer 021,Independent Store,POS Display Stand,Displays,2,180.23,360.46
+11425,Invoice,2023-05-10,Customer 054,Supermarket,POS Display Stand,Displays,4,168.1,672.4
+10982,Invoice,2023-05-12,Customer 044,Supermarket,POS Display Stand,Displays,1,170.91,170.91
+10563,Invoice,2023-05-12,Customer 039,Supermarket,EAS Security Tag,Security,193,3.21,619.53
+10690,Invoice,2023-05-12,Customer 008,Independent Store,Price Gun Labels,Labels,53,5.91,313.23
+10227,Invoice,2023-05-13,Customer 046,Wholesaler,EAS Label Sheet,Security,138,8.73,1204.74
+10984,Invoice,2023-05-14,Customer 017,Independent Store,POS Display Stand,Displays,2,177.72,355.44
+10425,Invoice,2023-05-14,Customer 033,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,97,28.32,2747.04
+10510,Invoice,2023-05-15,Customer 060,Independent Store,Colored Paper Roll,Paper Rolls,12,25.65,307.8
+10335,Invoice,2023-05-15,Customer 037,Wholesaler,Barcode Labels 1000pc,Labels,26,37.82,983.32
+10209,Invoice,2023-05-15,Customer 009,Hypermarket Chain,POS Display Stand,Displays,11,154.12,1695.32
+10120,Invoice,2023-05-16,Customer 029,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,14,32.87,460.18
+10678,Invoice,2023-05-16,Customer 056,Hypermarket Chain,Barcode Labels 1000pc,Labels,38,40.51,1539.38
+10143,Invoice,2023-05-16,Customer 014,Wholesaler,EAS Label Sheet,Security,128,8.62,1103.36
+10156,Invoice,2023-05-16,Customer 059,Independent Store,EAS Security Tag,Security,83,3.4,282.2
+11358,Invoice,2023-05-16,Customer 035,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,70,27.52,1926.4
+10111,Invoice,2023-05-17,Customer 049,Independent Store,POS Display Stand,Displays,4,176.05,704.2
+10823,Invoice,2023-05-17,Customer 015,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,21,20.63,433.23
+10431,Invoice,2023-05-17,Customer 049,Independent Store,EAS Security Tag,Security,97,3.51,340.47
+11292,Invoice,2023-05-17,Customer 030,Supermarket,Price Gun Labels,Labels,115,5.79,665.85
+11117,Invoice,2023-05-18,Customer 053,Supermarket,POS Display Stand,Displays,3,165.51,496.53
+10942,Invoice,2023-05-18,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,239,5.43,1297.77
+10017,Invoice,2023-05-18,Customer 006,Wholesaler,Colored Paper Roll,Paper Rolls,26,21.36,555.36
+10238,Invoice,2023-05-18,Customer 035,Wholesaler,EAS Security Tag,Security,239,2.96,707.44
+10507,Invoice,2023-05-18,Customer 058,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,106,27.88,2955.28
+11074,Invoice,2023-05-19,Customer 042,Wholesaler,Barcode Labels 1000pc,Labels,18,38.51,693.18
+10950,Invoice,2023-05-21,Customer 026,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,31.24,749.76
+10095,Invoice,2023-05-21,Customer 010,Hypermarket Chain,Colored Paper Roll,Paper Rolls,45,21.99,989.55
+10571,Invoice,2023-05-21,Customer 033,Hypermarket Chain,Price Gun Labels,Labels,217,5.22,1132.74
+10428,Invoice,2023-05-22,Customer 023,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,110,27.71,3048.1
+10261,Invoice,2023-05-22,Customer 039,Supermarket,Barcode Labels 1000pc,Labels,21,42.71,896.91
+10395,Invoice,2023-05-22,Customer 013,Independent Store,POS Display Stand,Displays,3,175.03,525.09
+11337,Invoice,2023-05-23,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,89,28.44,2531.16
+10247,Invoice,2023-05-23,Customer 029,Independent Store,EAS Security Tag,Security,69,3.56,245.64
+11022,Invoice,2023-05-23,Customer 013,Independent Store,EAS Label Sheet,Security,38,9.79,372.02
+10826,Invoice,2023-05-24,Customer 056,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,86,28.88,2483.68
+11260,Invoice,2023-05-25,Customer 027,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,39,29.37,1145.43
+10243,Invoice,2023-05-25,Customer 059,Independent Store,POS Display Stand,Displays,1,183.97,183.97
+10284,Invoice,2023-05-27,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,20,32.57,651.4
+10252,Invoice,2023-05-28,Customer 048,Wholesaler,EAS Label Sheet,Security,136,8.73,1187.28
+11162,Invoice,2023-05-28,Customer 023,Hypermarket Chain,EAS Security Tag,Security,370,3.15,1165.5
+10205,Invoice,2023-05-28,Customer 024,Wholesaler,EAS Label Sheet,Security,141,8.43,1188.63
+10728,Invoice,2023-05-29,Customer 045,Hypermarket Chain,Barcode Labels 1000pc,Labels,33,38.68,1276.44
+10269,Invoice,2023-05-31,Customer 029,Independent Store,EAS Security Tag,Security,94,3.47,326.18
+10787,Invoice,2023-05-31,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,27,22.89,618.03
+11053,Invoice,2023-05-31,Customer 057,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,31.28,594.32
+10569,Invoice,2023-05-31,Customer 020,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,66,20.25,1336.5
+11285,Invoice,2023-05-31,Customer 022,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,53,19.8,1049.4
+10868,Invoice,2023-06-02,Customer 031,Supermarket,Barcode Labels 1000pc,Labels,14,41.44,580.16
+10061,Invoice,2023-06-02,Customer 006,Wholesaler,Price Gun Labels,Labels,161,5.18,833.98
+11494,Invoice,2023-06-02,Customer 019,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,62,27.08,1678.96
+11390,Invoice,2023-06-03,Customer 047,Supermarket,Price Gun Labels,Labels,128,5.73,733.44
+10432,Invoice,2023-06-04,Customer 039,Supermarket,Price Gun Labels,Labels,121,5.7,689.7
+10172,Invoice,2023-06-04,Customer 050,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,61,26.39,1609.79
+10796,Invoice,2023-06-04,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,61,26.92,1642.12
+10285,Invoice,2023-06-04,Customer 012,Wholesaler,POS Display Stand,Displays,6,150.47,902.82
+10827,Invoice,2023-06-05,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,168,8.57,1439.76
+11227,Invoice,2023-06-05,Customer 034,Independent Store,EAS Label Sheet,Security,42,10.07,422.94
+10830,Invoice,2023-06-06,Customer 045,Hypermarket Chain,EAS Label Sheet,Security,176,8.54,1503.04
+10707,Invoice,2023-06-06,Customer 051,Wholesaler,EAS Label Sheet,Security,129,8.71,1123.59
+10315,Invoice,2023-06-07,Customer 026,Independent Store,EAS Label Sheet,Security,33,9.9,326.7
+10524,Invoice,2023-06-07,Customer 051,Wholesaler,EAS Label Sheet,Security,129,8.37,1079.73
+11202,Invoice,2023-06-07,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,70,28.21,1974.7
+10662,Invoice,2023-06-10,Customer 016,Wholesaler,EAS Security Tag,Security,248,2.9,719.2
+10206,Invoice,2023-06-10,Customer 025,Wholesaler,Price Gun Labels,Labels,177,4.97,879.69
+10852,Invoice,2023-06-12,Customer 048,Wholesaler,EAS Label Sheet,Security,122,8.32,1015.04
+10312,Invoice,2023-06-12,Customer 060,Independent Store,Colored Paper Roll,Paper Rolls,14,24.97,349.58
+11041,Invoice,2023-06-13,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,93,28.36,2637.48
+10318,Invoice,2023-06-13,Customer 049,Independent Store,Price Gun Labels,Labels,47,6.03,283.41
+10239,Invoice,2023-06-14,Customer 021,Independent Store,Barcode Labels 1000pc,Labels,7,45.09,315.63
+10882,Invoice,2023-06-14,Customer 049,Independent Store,POS Display Stand,Displays,1,183.42,183.42
+10824,Invoice,2023-06-14,Customer 002,Wholesaler,EAS Security Tag,Security,241,2.89,696.49
+11088,Invoice,2023-06-14,Customer 050,Wholesaler,EAS Security Tag,Security,222,3.01,668.22
+10367,Invoice,2023-06-15,Customer 021,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,28,32.06,897.68
+10755,Invoice,2023-06-15,Customer 011,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,27,20.65,557.55
+10652,Invoice,2023-06-15,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,7,24.48,171.36
+11219,Invoice,2023-06-16,Customer 038,Wholesaler,EAS Label Sheet,Security,113,8.53,963.89
+10256,Invoice,2023-06-17,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,7,46.34,324.38
+11242,Invoice,2023-06-18,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,21,24.14,506.94
+10619,Invoice,2023-06-18,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,11,43.56,479.16
+10835,Invoice,2023-06-20,Customer 002,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,55,27.76,1526.8
+10874,Invoice,2023-06-21,Customer 013,Independent Store,EAS Label Sheet,Security,34,9.82,333.88
+11174,Invoice,2023-06-21,Customer 055,Supermarket,Colored Paper Roll,Paper Rolls,22,23.03,506.66
+10912,Invoice,2023-06-22,Customer 006,Wholesaler,POS Display Stand,Displays,6,152.43,914.58
+10250,Invoice,2023-06-22,Customer 003,Independent Store,EAS Label Sheet,Security,32,9.82,314.24
+10879,Invoice,2023-06-22,Customer 002,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,74,27.83,2059.42
+10772,Invoice,2023-06-22,Customer 054,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,55,19.2,1056.0
+10864,Invoice,2023-06-23,Customer 038,Wholesaler,POS Display Stand,Displays,6,149.87,899.22
+10850,Invoice,2023-06-23,Customer 024,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,66,26.78,1767.48
+10567,Invoice,2023-06-23,Customer 022,Supermarket,EAS Security Tag,Security,182,3.2,582.4
+10397,Invoice,2023-06-25,Customer 003,Independent Store,EAS Security Tag,Security,78,3.5,273.0
+10233,Invoice,2023-06-25,Customer 010,Hypermarket Chain,POS Display Stand,Displays,12,157.16,1885.92
+11064,Invoice,2023-06-26,Customer 007,Hypermarket Chain,Barcode Labels 1000pc,Labels,38,38.69,1470.22
+10689,Invoice,2023-06-27,Customer 060,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,18,20.8,374.4
+10909,Invoice,2023-06-27,Customer 058,Hypermarket Chain,EAS Security Tag,Security,292,3.01,878.92
+10903,Invoice,2023-06-28,Customer 003,Independent Store,Price Gun Labels,Labels,64,6.04,386.56
+11480,Invoice,2023-06-28,Customer 027,Supermarket,POS Display Stand,Displays,6,170.5,1023.0
+10869,Invoice,2023-06-29,Customer 049,Independent Store,Colored Paper Roll,Paper Rolls,5,25.53,127.65
+11092,Invoice,2023-06-29,Customer 043,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,20,21.26,425.2
+10908,Invoice,2023-06-29,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,57,29.99,1709.43
+10085,Invoice,2023-06-29,Customer 045,Hypermarket Chain,Colored Paper Roll,Paper Rolls,50,21.49,1074.5
+10488,Invoice,2023-06-29,Customer 046,Wholesaler,Barcode Labels 1000pc,Labels,26,37.25,968.5
+11001,Invoice,2023-06-30,Customer 030,Supermarket,POS Display Stand,Displays,7,172.26,1205.82
+10292,Invoice,2023-06-30,Customer 048,Wholesaler,Barcode Labels 1000pc,Labels,28,37.54,1051.12
+11473,Invoice,2023-06-30,Customer 025,Wholesaler,Price Gun Labels,Labels,177,5.14,909.78
+11475,Invoice,2023-07-01,Customer 012,Wholesaler,POS Display Stand,Displays,3,151.29,453.87
+10267,Invoice,2023-07-01,Customer 022,Supermarket,Colored Paper Roll,Paper Rolls,15,23.79,356.85
+10311,Invoice,2023-07-01,Customer 015,Independent Store,Colored Paper Roll,Paper Rolls,10,24.38,243.8
+11034,Invoice,2023-07-01,Customer 039,Supermarket,Barcode Labels 1000pc,Labels,14,42.43,594.02
+10453,Invoice,2023-07-02,Customer 032,Hypermarket Chain,Barcode Labels 1000pc,Labels,27,40.22,1085.94
+10197,Invoice,2023-07-02,Customer 059,Independent Store,Colored Paper Roll,Paper Rolls,13,25.34,329.42
+11132,Invoice,2023-07-02,Customer 022,Supermarket,Barcode Labels 1000pc,Labels,16,43.55,696.8
+10857,Invoice,2023-07-02,Customer 043,Independent Store,Price Gun Labels,Labels,44,5.99,263.56
+10465,Invoice,2023-07-03,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,22.32,870.48
+11409,Invoice,2023-07-03,Customer 035,Wholesaler,Barcode Labels 1000pc,Labels,19,37.89,719.91
+10343,Invoice,2023-07-03,Customer 032,Hypermarket Chain,Price Gun Labels,Labels,195,5.28,1029.6
+11331,Invoice,2023-07-05,Customer 023,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,98,28.11,2754.78
+11168,Invoice,2023-07-06,Customer 057,Independent Store,Price Gun Labels,Labels,57,5.89,335.73
+10441,Invoice,2023-07-06,Customer 023,Hypermarket Chain,EAS Security Tag,Security,333,3.08,1025.64
+11348,Invoice,2023-07-06,Customer 045,Hypermarket Chain,Price Gun Labels,Labels,222,5.35,1187.7
+11414,Invoice,2023-07-06,Customer 051,Wholesaler,POS Display Stand,Displays,4,152.2,608.8
+10517,Invoice,2023-07-08,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,50,22.26,1113.0
+10906,Invoice,2023-07-08,Customer 060,Independent Store,Price Gun Labels,Labels,43,5.88,252.84
+10181,Invoice,2023-07-08,Customer 039,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,33,30.36,1001.88
+10374,Invoice,2023-07-08,Customer 029,Independent Store,Colored Paper Roll,Paper Rolls,12,25.48,305.76
+11320,Invoice,2023-07-08,Customer 009,Hypermarket Chain,Price Gun Labels,Labels,199,5.3,1054.7
+10192,Invoice,2023-07-08,Customer 019,Wholesaler,EAS Security Tag,Security,234,3.03,709.02
+11406,Invoice,2023-07-08,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,26,21.34,554.84
+10300,Invoice,2023-07-08,Customer 033,Hypermarket Chain,EAS Label Sheet,Security,151,8.95,1351.45
+11378,Invoice,2023-07-09,Customer 018,Hypermarket Chain,Colored Paper Roll,Paper Rolls,45,22.41,1008.45
+10969,Invoice,2023-07-09,Customer 019,Wholesaler,POS Display Stand,Displays,4,154.49,617.96
+11123,Invoice,2023-07-09,Customer 021,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,24,20.54,492.96
+10955,Invoice,2023-07-10,Customer 001,Hypermarket Chain,POS Display Stand,Displays,9,162.81,1465.29
+11229,Invoice,2023-07-11,Customer 001,Hypermarket Chain,POS Display Stand,Displays,8,158.5,1268.0
+10914,Invoice,2023-07-11,Customer 055,Supermarket,POS Display Stand,Displays,3,172.47,517.41
+10358,Invoice,2023-07-12,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,156,8.78,1369.68
+10123,Invoice,2023-07-12,Customer 003,Independent Store,EAS Label Sheet,Security,34,9.77,332.18
+10364,Invoice,2023-07-13,Customer 037,Wholesaler,Colored Paper Roll,Paper Rolls,22,20.96,461.12
+10531,Invoice,2023-07-13,Customer 052,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,105,18.11,1901.55
+11139,Invoice,2023-07-13,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,179,8.56,1532.24
+10621,Invoice,2023-07-13,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,43,30.87,1327.41
+11056,Invoice,2023-07-14,Customer 020,Supermarket,EAS Security Tag,Security,170,3.36,571.2
+11185,Invoice,2023-07-14,Customer 054,Supermarket,EAS Label Sheet,Security,101,9.3,939.3
+11160,Invoice,2023-07-15,Customer 001,Hypermarket Chain,EAS Label Sheet,Security,153,8.76,1340.28
+11029,Invoice,2023-07-15,Customer 002,Wholesaler,POS Display Stand,Displays,5,153.27,766.35
+11151,Invoice,2023-07-15,Customer 031,Supermarket,EAS Label Sheet,Security,85,9.37,796.45
+11016,Invoice,2023-07-17,Customer 037,Wholesaler,Price Gun Labels,Labels,157,5.24,822.68
+10062,Invoice,2023-07-17,Customer 039,Supermarket,Barcode Labels 1000pc,Labels,15,41.41,621.15
+11067,Invoice,2023-07-17,Customer 009,Hypermarket Chain,Barcode Labels 1000pc,Labels,31,40.74,1262.94
+10232,Invoice,2023-07-17,Customer 004,Supermarket,Price Gun Labels,Labels,124,5.65,700.6
+11254,Invoice,2023-07-18,Customer 029,Independent Store,Price Gun Labels,Labels,50,6.16,308.0
+11030,Invoice,2023-07-19,Customer 034,Independent Store,Price Gun Labels,Labels,52,6.1,317.2
+10537,Invoice,2023-07-20,Customer 028,Wholesaler,Price Gun Labels,Labels,169,4.96,838.24
+10810,Invoice,2023-07-20,Customer 042,Wholesaler,Price Gun Labels,Labels,151,5.03,759.53
+10184,Invoice,2023-07-21,Customer 053,Supermarket,Barcode Labels 1000pc,Labels,14,43.34,606.76
+10559,Invoice,2023-07-21,Customer 029,Independent Store,Barcode Labels 1000pc,Labels,4,45.53,182.12
+11073,Invoice,2023-07-21,Customer 018,Hypermarket Chain,Colored Paper Roll,Paper Rolls,34,21.93,745.62
+10577,Invoice,2023-07-21,Customer 029,Independent Store,EAS Label Sheet,Security,39,9.9,386.1
+10628,Invoice,2023-07-22,Customer 039,Supermarket,Price Gun Labels,Labels,126,5.49,691.74
+10981,Invoice,2023-07-22,Customer 040,Independent Store,Colored Paper Roll,Paper Rolls,7,24.88,174.16
+10080,Invoice,2023-07-23,Customer 057,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,24,21.17,508.08
+10518,Invoice,2023-07-23,Customer 032,Hypermarket Chain,POS Display Stand,Displays,8,154.99,1239.92
+11434,Invoice,2023-07-23,Customer 003,Independent Store,POS Display Stand,Displays,2,176.97,353.94
+11466,Invoice,2023-07-24,Customer 004,Supermarket,Barcode Labels 1000pc,Labels,22,42.99,945.78
+10346,Invoice,2023-07-24,Customer 017,Independent Store,EAS Security Tag,Security,78,3.53,275.34
+10962,Invoice,2023-07-25,Customer 004,Supermarket,Barcode Labels 1000pc,Labels,15,43.45,651.75
+11059,Invoice,2023-07-25,Customer 049,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,18,32.71,588.78
+10615,Invoice,2023-07-26,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,28,20.94,586.32
+10660,Invoice,2023-07-26,Customer 027,Supermarket,Colored Paper Roll,Paper Rolls,24,23.65,567.6
+10647,Invoice,2023-07-26,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,40,21.87,874.8
+10625,Invoice,2023-07-27,Customer 042,Wholesaler,POS Display Stand,Displays,9,149.39,1344.51
+11377,Invoice,2023-07-27,Customer 018,Hypermarket Chain,POS Display Stand,Displays,6,155.0,930.0
+10980,Invoice,2023-07-29,Customer 048,Wholesaler,POS Display Stand,Displays,5,152.48,762.4
+11346,Invoice,2023-07-30,Customer 001,Hypermarket Chain,EAS Label Sheet,Security,178,9.01,1603.78
+10763,Invoice,2023-07-31,Customer 016,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,79,17.51,1383.29
+10740,Invoice,2023-07-31,Customer 054,Supermarket,EAS Label Sheet,Security,89,9.62,856.18
+10677,Invoice,2023-08-01,Customer 003,Independent Store,Price Gun Labels,Labels,53,5.85,310.05
+10193,Invoice,2023-08-01,Customer 036,Hypermarket Chain,Barcode Labels 1000pc,Labels,28,39.21,1097.88
+11230,Invoice,2023-08-02,Customer 030,Supermarket,POS Display Stand,Displays,3,168.01,504.03
+10601,Invoice,2023-08-03,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,175,8.97,1569.75
+10008,Invoice,2023-08-03,Customer 056,Hypermarket Chain,EAS Security Tag,Security,345,3.11,1072.95
+10158,Invoice,2023-08-04,Customer 009,Hypermarket Chain,Colored Paper Roll,Paper Rolls,58,21.52,1248.16
+10708,Invoice,2023-08-04,Customer 027,Supermarket,EAS Label Sheet,Security,93,9.63,895.59
+10019,Invoice,2023-08-04,Customer 056,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,141,18.79,2649.39
+10377,Invoice,2023-08-04,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,46,22.58,1038.68
+10841,Invoice,2023-08-04,Customer 017,Independent Store,EAS Security Tag,Security,70,3.56,249.2
+11374,Invoice,2023-08-05,Customer 048,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,67,17.98,1204.66
+10945,Invoice,2023-08-05,Customer 001,Hypermarket Chain,Barcode Labels 1000pc,Labels,45,39.26,1766.7
+10411,Invoice,2023-08-05,Customer 053,Supermarket,Barcode Labels 1000pc,Labels,22,42.53,935.66
+11027,Invoice,2023-08-06,Customer 032,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,126,17.99,2266.74
+10816,Invoice,2023-08-06,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,24,37.9,909.6
+11283,Invoice,2023-08-07,Customer 018,Hypermarket Chain,EAS Label Sheet,Security,155,9.04,1401.2
+10245,Invoice,2023-08-08,Customer 050,Wholesaler,EAS Label Sheet,Security,127,8.74,1109.98
+10541,Invoice,2023-08-08,Customer 052,Hypermarket Chain,Colored Paper Roll,Paper Rolls,34,21.78,740.52
+11012,Invoice,2023-08-08,Customer 015,Independent Store,EAS Security Tag,Security,76,3.54,269.04
+11483,Invoice,2023-08-08,Customer 010,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,127,18.08,2296.16
+10780,Invoice,2023-08-08,Customer 014,Wholesaler,Price Gun Labels,Labels,159,5.02,798.18
+11335,Invoice,2023-08-08,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,164,8.59,1408.76
+10328,Invoice,2023-08-08,Customer 034,Independent Store,POS Display Stand,Displays,1,175.1,175.1
+10691,Invoice,2023-08-09,Customer 043,Independent Store,EAS Label Sheet,Security,33,9.79,323.07
+10012,Invoice,2023-08-09,Customer 015,Independent Store,Price Gun Labels,Labels,50,5.86,293.0
+10457,Invoice,2023-08-09,Customer 054,Supermarket,EAS Label Sheet,Security,90,9.38,844.2
+10175,Invoice,2023-08-10,Customer 056,Hypermarket Chain,Price Gun Labels,Labels,232,5.42,1257.44
+10375,Invoice,2023-08-10,Customer 031,Supermarket,EAS Label Sheet,Security,78,9.52,742.56
+11262,Invoice,2023-08-10,Customer 058,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,103,18.6,1915.8
+11013,Invoice,2023-08-10,Customer 013,Independent Store,Barcode Labels 1000pc,Labels,9,44.55,400.95
+10272,Invoice,2023-08-10,Customer 043,Independent Store,Barcode Labels 1000pc,Labels,13,44.94,584.22
+11234,Invoice,2023-08-10,Customer 037,Wholesaler,EAS Security Tag,Security,266,2.93,779.38
+10449,Invoice,2023-08-10,Customer 037,Wholesaler,POS Display Stand,Displays,11,156.96,1726.56
+10006,Invoice,2023-08-11,Customer 048,Wholesaler,EAS Label Sheet,Security,123,8.45,1039.35
+11203,Invoice,2023-08-11,Customer 007,Hypermarket Chain,Colored Paper Roll,Paper Rolls,43,22.2,954.6
+10014,Invoice,2023-08-12,Customer 044,Supermarket,Barcode Labels 1000pc,Labels,14,42.96,601.44
+10956,Invoice,2023-08-12,Customer 019,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,57,27.21,1550.97
+10225,Invoice,2023-08-12,Customer 020,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,50,29.56,1478.0
+11438,Invoice,2023-08-12,Customer 045,Hypermarket Chain,Barcode Labels 1000pc,Labels,42,40.07,1682.94
+11155,Invoice,2023-08-13,Customer 031,Supermarket,Barcode Labels 1000pc,Labels,15,41.27,619.05
+11145,Invoice,2023-08-13,Customer 019,Wholesaler,Price Gun Labels,Labels,138,5.0,690.0
+10614,Invoice,2023-08-13,Customer 014,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,53,27.11,1436.83
+10201,Invoice,2023-08-14,Customer 025,Wholesaler,EAS Label Sheet,Security,104,8.25,858.0
+11244,Invoice,2023-08-15,Customer 002,Wholesaler,EAS Security Tag,Security,231,3.01,695.31
+10241,Invoice,2023-08-16,Customer 058,Hypermarket Chain,POS Display Stand,Displays,8,157.88,1263.04
+10668,Invoice,2023-08-16,Customer 045,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,100,18.08,1808.0
+10368,Invoice,2023-08-18,Customer 056,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,123,18.92,2327.16
+11407,Invoice,2023-08-19,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,9,25.02,225.18
+10439,Invoice,2023-08-20,Customer 036,Hypermarket Chain,EAS Label Sheet,Security,169,8.67,1465.23
+11231,Invoice,2023-08-20,Customer 059,Independent Store,Barcode Labels 1000pc,Labels,4,44.39,177.56
+10082,Invoice,2023-08-20,Customer 037,Wholesaler,POS Display Stand,Displays,8,155.64,1245.12
+10712,Invoice,2023-08-21,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,189,9.06,1712.34
+11495,Invoice,2023-08-21,Customer 012,Wholesaler,Colored Paper Roll,Paper Rolls,41,21.45,879.45
+10490,Invoice,2023-08-21,Customer 013,Independent Store,EAS Label Sheet,Security,38,9.95,378.1
+11171,Invoice,2023-08-22,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,24,23.43,562.32
+10152,Invoice,2023-08-22,Customer 038,Wholesaler,Colored Paper Roll,Paper Rolls,33,21.38,705.54
+10613,Invoice,2023-08-23,Customer 031,Supermarket,Barcode Labels 1000pc,Labels,24,43.16,1035.84
+11273,Invoice,2023-08-23,Customer 024,Wholesaler,Colored Paper Roll,Paper Rolls,28,20.66,578.48
+10556,Invoice,2023-08-24,Customer 044,Supermarket,Price Gun Labels,Labels,124,5.57,690.68
+10679,Invoice,2023-08-24,Customer 012,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,50,26.87,1343.5
+10128,Invoice,2023-08-24,Customer 014,Wholesaler,EAS Label Sheet,Security,125,8.36,1045.0
+10877,Invoice,2023-08-25,Customer 056,Hypermarket Chain,Price Gun Labels,Labels,233,5.22,1216.26
+10800,Invoice,2023-08-25,Customer 049,Independent Store,EAS Label Sheet,Security,32,9.97,319.04
+10749,Invoice,2023-08-25,Customer 004,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,60,19.23,1153.8
+10648,Invoice,2023-08-27,Customer 029,Independent Store,EAS Security Tag,Security,73,3.56,259.88
+10054,Invoice,2023-08-28,Customer 045,Hypermarket Chain,EAS Security Tag,Security,352,3.16,1112.32
+10265,Invoice,2023-08-28,Customer 017,Independent Store,EAS Label Sheet,Security,49,10.12,495.88
+10592,Invoice,2023-08-29,Customer 060,Independent Store,EAS Security Tag,Security,73,3.4,248.2
+10387,Invoice,2023-08-30,Customer 033,Hypermarket Chain,EAS Security Tag,Security,334,3.13,1045.42
+10552,Invoice,2023-08-30,Customer 005,Supermarket,Barcode Labels 1000pc,Labels,21,43.08,904.68
+11201,Invoice,2023-08-30,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,18,31.67,570.06
+10495,Invoice,2023-08-30,Customer 006,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,51,26.62,1357.62
+10536,Invoice,2023-08-31,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,8,43.77,350.16
+11131,Invoice,2023-08-31,Customer 031,Supermarket,Price Gun Labels,Labels,114,5.76,656.64
+11359,Invoice,2023-09-01,Customer 059,Independent Store,EAS Label Sheet,Security,43,10.13,435.59
+11098,Invoice,2023-09-02,Customer 017,Independent Store,Colored Paper Roll,Paper Rolls,15,24.67,370.05
+10446,Invoice,2023-09-02,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,52,30.56,1589.12
+11441,Invoice,2023-09-02,Customer 005,Supermarket,Price Gun Labels,Labels,136,5.64,767.04
+10352,Invoice,2023-09-03,Customer 048,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,108,17.83,1925.64
+10293,Invoice,2023-09-04,Customer 045,Hypermarket Chain,Barcode Labels 1000pc,Labels,37,39.54,1462.98
+10296,Invoice,2023-09-04,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,25,31.09,777.25
+10207,Invoice,2023-09-04,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,18,31.81,572.58
+10013,Invoice,2023-09-05,Customer 038,Wholesaler,POS Display Stand,Displays,10,150.27,1502.7
+10711,Invoice,2023-09-06,Customer 020,Supermarket,Barcode Labels 1000pc,Labels,18,43.23,778.14
+10860,Invoice,2023-09-07,Customer 012,Wholesaler,Barcode Labels 1000pc,Labels,29,37.76,1095.04
+10176,Invoice,2023-09-08,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,205,8.56,1754.8
+10822,Invoice,2023-09-08,Customer 008,Independent Store,Price Gun Labels,Labels,74,6.07,449.18
+10083,Invoice,2023-09-08,Customer 003,Independent Store,EAS Label Sheet,Security,45,9.92,446.4
+10361,Invoice,2023-09-09,Customer 021,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,25,32.41,810.25
+10751,Invoice,2023-09-09,Customer 002,Wholesaler,POS Display Stand,Displays,7,156.6,1096.2
+10888,Invoice,2023-09-09,Customer 051,Wholesaler,EAS Security Tag,Security,300,3.03,909.0
+11153,Invoice,2023-09-09,Customer 059,Independent Store,EAS Security Tag,Security,85,3.6,306.0
+10723,Invoice,2023-09-10,Customer 060,Independent Store,EAS Label Sheet,Security,56,9.78,547.68
+10423,Invoice,2023-09-10,Customer 003,Independent Store,Price Gun Labels,Labels,67,6.1,408.7
+10926,Invoice,2023-09-10,Customer 042,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,70,26.53,1857.1
+10819,Invoice,2023-09-11,Customer 012,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,71,26.82,1904.22
+10964,Invoice,2023-09-11,Customer 051,Wholesaler,EAS Security Tag,Security,304,2.99,908.96
+11112,Invoice,2023-09-12,Customer 034,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,23,32.71,752.33
+10263,Invoice,2023-09-13,Customer 058,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,89,28.58,2543.62
+11111,Invoice,2023-09-13,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,49,21.21,1039.29
+11233,Invoice,2023-09-14,Customer 023,Hypermarket Chain,EAS Security Tag,Security,408,3.03,1236.24
+11247,Invoice,2023-09-15,Customer 052,Hypermarket Chain,Price Gun Labels,Labels,269,5.35,1439.15
+10948,Invoice,2023-09-15,Customer 025,Wholesaler,Price Gun Labels,Labels,191,5.12,977.92
+10382,Invoice,2023-09-17,Customer 020,Supermarket,Price Gun Labels,Labels,138,5.77,796.26
+10445,Invoice,2023-09-17,Customer 008,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,25,20.93,523.25
+10623,Invoice,2023-09-18,Customer 009,Hypermarket Chain,Price Gun Labels,Labels,256,5.4,1382.4
+11404,Invoice,2023-09-18,Customer 003,Independent Store,EAS Security Tag,Security,98,3.49,342.02
+10218,Invoice,2023-09-19,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,52,22.51,1170.52
+11062,Invoice,2023-09-19,Customer 040,Independent Store,POS Display Stand,Displays,2,180.79,361.58
+10145,Invoice,2023-09-20,Customer 046,Wholesaler,EAS Label Sheet,Security,142,8.7,1235.4
+10470,Invoice,2023-09-21,Customer 052,Hypermarket Chain,EAS Security Tag,Security,377,3.08,1161.16
+10895,Invoice,2023-09-21,Customer 034,Independent Store,Barcode Labels 1000pc,Labels,6,44.51,267.06
+11464,Invoice,2023-09-21,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,42,20.65,867.3
+11115,Invoice,2023-09-22,Customer 053,Supermarket,Colored Paper Roll,Paper Rolls,33,23.45,773.85
+10213,Invoice,2023-09-22,Customer 019,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,88,18.01,1584.88
+10792,Invoice,2023-09-24,Customer 043,Independent Store,EAS Security Tag,Security,83,3.41,283.03
+10544,Invoice,2023-09-24,Customer 045,Hypermarket Chain,Price Gun Labels,Labels,264,5.2,1372.8
+10803,Invoice,2023-09-25,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,35,20.96,733.6
+10112,Invoice,2023-09-25,Customer 007,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,121,18.43,2230.03
+10386,Invoice,2023-09-27,Customer 057,Independent Store,Barcode Labels 1000pc,Labels,6,45.34,272.04
+10199,Invoice,2023-09-27,Customer 020,Supermarket,Price Gun Labels,Labels,136,5.75,782.0
+10427,Invoice,2023-09-28,Customer 021,Independent Store,EAS Label Sheet,Security,43,9.79,420.97
+10866,Invoice,2023-09-28,Customer 001,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,136,18.28,2486.08
+10162,Invoice,2023-09-29,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,33,37.58,1240.14
+11256,Invoice,2023-10-01,Customer 006,Wholesaler,Colored Paper Roll,Paper Rolls,40,21.31,852.4
+10939,Invoice,2023-10-01,Customer 027,Supermarket,Price Gun Labels,Labels,136,5.52,750.72
+10040,Invoice,2023-10-01,Customer 008,Independent Store,POS Display Stand,Displays,3,177.16,531.48
+11334,Invoice,2023-10-01,Customer 040,Independent Store,EAS Security Tag,Security,94,3.45,324.3
+11393,Invoice,2023-10-01,Customer 014,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,64,26.59,1701.76
+10348,Invoice,2023-10-04,Customer 001,Hypermarket Chain,Barcode Labels 1000pc,Labels,43,39.64,1704.52
+10388,Invoice,2023-10-04,Customer 002,Wholesaler,Colored Paper Roll,Paper Rolls,48,20.69,993.12
+10696,Invoice,2023-10-04,Customer 032,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,136,18.08,2458.88
+11354,Invoice,2023-10-05,Customer 003,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,30,20.65,619.5
+10498,Invoice,2023-10-05,Customer 029,Independent Store,Price Gun Labels,Labels,88,6.15,541.2
+10925,Invoice,2023-10-05,Customer 060,Independent Store,EAS Security Tag,Security,89,3.53,314.17
+10124,Invoice,2023-10-09,Customer 039,Supermarket,Barcode Labels 1000pc,Labels,25,41.8,1045.0
+10366,Invoice,2023-10-09,Customer 026,Independent Store,POS Display Stand,Displays,1,174.87,174.87
+10052,Invoice,2023-10-09,Customer 048,Wholesaler,Price Gun Labels,Labels,192,5.09,977.28
+11485,Invoice,2023-10-09,Customer 030,Supermarket,Barcode Labels 1000pc,Labels,21,42.99,902.79
+11070,Invoice,2023-10-10,Customer 029,Independent Store,Price Gun Labels,Labels,75,5.84,438.0
+11237,Invoice,2023-10-10,Customer 045,Hypermarket Chain,EAS Security Tag,Security,418,3.13,1308.34
+10548,Invoice,2023-10-11,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,28,21.8,610.4
+10839,Invoice,2023-10-11,Customer 035,Wholesaler,POS Display Stand,Displays,4,153.48,613.92
+11221,Invoice,2023-10-11,Customer 022,Supermarket,Barcode Labels 1000pc,Labels,19,42.55,808.45
+10858,Invoice,2023-10-11,Customer 003,Independent Store,POS Display Stand,Displays,5,178.81,894.05
+10519,Invoice,2023-10-12,Customer 043,Independent Store,Colored Paper Roll,Paper Rolls,16,24.82,397.12
+10597,Invoice,2023-10-12,Customer 048,Wholesaler,Colored Paper Roll,Paper Rolls,37,21.32,788.84
+10413,Invoice,2023-10-13,Customer 022,Supermarket,EAS Label Sheet,Security,113,9.54,1078.02
+10067,Invoice,2023-10-13,Customer 019,Wholesaler,POS Display Stand,Displays,9,150.62,1355.58
+10716,Invoice,2023-10-13,Customer 039,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,73,19.18,1400.14
+11410,Invoice,2023-10-14,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,195,8.74,1704.3
+10228,Invoice,2023-10-14,Customer 051,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,103,17.36,1788.08
+10499,Invoice,2023-10-15,Customer 039,Supermarket,EAS Label Sheet,Security,117,9.42,1102.14
+11274,Invoice,2023-10-15,Customer 030,Supermarket,POS Display Stand,Displays,6,173.12,1038.72
+10174,Invoice,2023-10-15,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,51,30.01,1530.51
+11156,Invoice,2023-10-16,Customer 005,Supermarket,EAS Label Sheet,Security,96,9.21,884.16
+11272,Invoice,2023-10-16,Customer 011,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,21,32.23,676.83
+11265,Invoice,2023-10-16,Customer 035,Wholesaler,POS Display Stand,Displays,5,153.57,767.85
+10146,Invoice,2023-10-16,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,32.69,621.11
+10672,Invoice,2023-10-17,Customer 034,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,32.31,775.44
+11195,Invoice,2023-10-18,Customer 018,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,107,27.52,2944.64
+10733,Invoice,2023-10-18,Customer 034,Independent Store,Barcode Labels 1000pc,Labels,11,45.96,505.56
+10814,Invoice,2023-10-20,Customer 026,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,32.92,790.08
+11383,Invoice,2023-10-20,Customer 029,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,37,21.06,779.22
+11432,Invoice,2023-10-21,Customer 009,Hypermarket Chain,EAS Security Tag,Security,405,3.12,1263.6
+11045,Invoice,2023-10-22,Customer 021,Independent Store,EAS Security Tag,Security,119,3.42,406.98
+11055,Invoice,2023-10-23,Customer 060,Independent Store,EAS Security Tag,Security,93,3.42,318.06
+11411,Invoice,2023-10-23,Customer 034,Independent Store,Price Gun Labels,Labels,57,6.17,351.69
+11085,Invoice,2023-10-24,Customer 033,Hypermarket Chain,EAS Security Tag,Security,396,3.01,1191.96
+10893,Invoice,2023-10-25,Customer 057,Independent Store,EAS Label Sheet,Security,51,9.96,507.96
+10097,Invoice,2023-10-25,Customer 015,Independent Store,Price Gun Labels,Labels,71,5.95,422.45
+10009,Invoice,2023-10-27,Customer 040,Independent Store,EAS Security Tag,Security,107,3.4,363.8
+10598,Invoice,2023-10-27,Customer 029,Independent Store,EAS Security Tag,Security,95,3.59,341.05
+10127,Invoice,2023-10-27,Customer 001,Hypermarket Chain,EAS Security Tag,Security,432,3.04,1313.28
+11124,Invoice,2023-10-28,Customer 056,Hypermarket Chain,EAS Label Sheet,Security,186,8.85,1646.1
+10641,Invoice,2023-10-28,Customer 046,Wholesaler,Barcode Labels 1000pc,Labels,41,38.57,1581.37
+10778,Invoice,2023-10-28,Customer 048,Wholesaler,Barcode Labels 1000pc,Labels,35,38.45,1345.75
+10975,Invoice,2023-10-28,Customer 035,Wholesaler,EAS Security Tag,Security,320,2.89,924.8
+10719,Invoice,2023-10-28,Customer 027,Supermarket,POS Display Stand,Displays,3,166.97,500.91
+11376,Invoice,2023-10-30,Customer 001,Hypermarket Chain,POS Display Stand,Displays,15,159.48,2392.2
+10341,Invoice,2023-10-31,Customer 006,Wholesaler,EAS Security Tag,Security,317,2.95,935.15
+10654,Invoice,2023-10-31,Customer 039,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,69,19.17,1322.73
+10931,Invoice,2023-10-31,Customer 045,Hypermarket Chain,Barcode Labels 1000pc,Labels,44,40.56,1784.64
+10933,Invoice,2023-10-31,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,247,5.41,1336.27
+11447,Invoice,2023-11-01,Customer 046,Wholesaler,EAS Label Sheet,Security,159,8.57,1362.63
+10299,Invoice,2023-11-01,Customer 021,Independent Store,POS Display Stand,Displays,1,182.7,182.7
+10416,Invoice,2023-11-01,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,62,29.6,1835.2
+10234,Invoice,2023-11-02,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,32.72,785.28
+11200,Invoice,2023-11-02,Customer 005,Supermarket,EAS Label Sheet,Security,120,9.35,1122.0
+11109,Invoice,2023-11-03,Customer 028,Wholesaler,Price Gun Labels,Labels,229,5.18,1186.22
+11429,Invoice,2023-11-03,Customer 035,Wholesaler,POS Display Stand,Displays,11,152.29,1675.19
+10180,Invoice,2023-11-03,Customer 020,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,59,29.97,1768.23
+10990,Invoice,2023-11-04,Customer 052,Hypermarket Chain,Barcode Labels 1000pc,Labels,34,40.24,1368.16
+10881,Invoice,2023-11-04,Customer 015,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,33,32.92,1086.36
+11214,Invoice,2023-11-04,Customer 036,Hypermarket Chain,EAS Security Tag,Security,457,3.04,1389.28
+10770,Invoice,2023-11-04,Customer 044,Supermarket,Price Gun Labels,Labels,160,5.53,884.8
+11295,Invoice,2023-11-05,Customer 027,Supermarket,POS Display Stand,Displays,6,167.87,1007.22
+11134,Invoice,2023-11-06,Customer 016,Wholesaler,EAS Security Tag,Security,335,2.97,994.95
+10683,Invoice,2023-11-06,Customer 042,Wholesaler,EAS Security Tag,Security,322,2.91,937.02
+10795,Invoice,2023-11-07,Customer 059,Independent Store,POS Display Stand,Displays,4,176.79,707.16
+10813,Invoice,2023-11-07,Customer 053,Supermarket,Price Gun Labels,Labels,182,5.7,1037.4
+10695,Invoice,2023-11-07,Customer 006,Wholesaler,POS Display Stand,Displays,12,156.18,1874.16
+10680,Invoice,2023-11-07,Customer 007,Hypermarket Chain,Colored Paper Roll,Paper Rolls,75,21.43,1607.25
+10580,Invoice,2023-11-07,Customer 044,Supermarket,EAS Label Sheet,Security,143,9.66,1381.38
+11284,Invoice,2023-11-08,Customer 026,Independent Store,EAS Security Tag,Security,105,3.59,376.95
+11372,Invoice,2023-11-09,Customer 019,Wholesaler,EAS Label Sheet,Security,168,8.54,1434.72
+11420,Invoice,2023-11-10,Customer 043,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,30,31.5,945.0
+11388,Invoice,2023-11-10,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,68,19.35,1315.8
+10045,Invoice,2023-11-10,Customer 002,Wholesaler,EAS Label Sheet,Security,179,8.41,1505.39
+11275,Invoice,2023-11-12,Customer 056,Hypermarket Chain,Colored Paper Roll,Paper Rolls,62,22.53,1396.86
+10398,Invoice,2023-11-12,Customer 034,Independent Store,Colored Paper Roll,Paper Rolls,7,24.52,171.64
+10566,Invoice,2023-11-13,Customer 008,Independent Store,EAS Security Tag,Security,116,3.5,406.0
+11371,Invoice,2023-11-13,Customer 058,Hypermarket Chain,Barcode Labels 1000pc,Labels,56,40.62,2274.72
+10287,Invoice,2023-11-13,Customer 024,Wholesaler,Barcode Labels 1000pc,Labels,41,37.62,1542.42
+11175,Invoice,2023-11-14,Customer 038,Wholesaler,EAS Label Sheet,Security,176,8.32,1464.32
+11099,Invoice,2023-11-14,Customer 054,Supermarket,POS Display Stand,Displays,5,171.16,855.8
+11338,Invoice,2023-11-14,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,57,21.7,1236.9
+11423,Invoice,2023-11-15,Customer 019,Wholesaler,Price Gun Labels,Labels,216,5.23,1129.68
+10202,Invoice,2023-11-15,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,41,37.44,1535.04
+10838,Invoice,2023-11-15,Customer 028,Wholesaler,EAS Security Tag,Security,344,2.98,1025.12
+10473,Invoice,2023-11-16,Customer 053,Supermarket,Price Gun Labels,Labels,188,5.58,1049.04
+10876,Invoice,2023-11-16,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,251,8.87,2226.37
+11431,Invoice,2023-11-16,Customer 056,Hypermarket Chain,EAS Security Tag,Security,468,3.02,1413.36
+11484,Invoice,2023-11-17,Customer 015,Independent Store,EAS Label Sheet,Security,58,9.73,564.34
+11340,Invoice,2023-11-17,Customer 028,Wholesaler,EAS Security Tag,Security,367,2.96,1086.32
+10022,Invoice,2023-11-17,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,35,20.75,726.25
+11129,Invoice,2023-11-18,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,46,21.21,975.66
+10554,Invoice,2023-11-18,Customer 011,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,28,31.36,878.08
+11344,Invoice,2023-11-18,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,57,21.94,1250.58
+10104,Invoice,2023-11-18,Customer 049,Independent Store,Price Gun Labels,Labels,79,5.94,469.26
+10759,Invoice,2023-11-19,Customer 040,Independent Store,Barcode Labels 1000pc,Labels,7,45.8,320.6
+10189,Invoice,2023-11-20,Customer 037,Wholesaler,Price Gun Labels,Labels,221,5.23,1155.83
+10066,Invoice,2023-11-20,Customer 019,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,133,17.43,2318.19
+10946,Invoice,2023-11-20,Customer 001,Hypermarket Chain,Barcode Labels 1000pc,Labels,45,38.63,1738.35
+10071,Invoice,2023-11-23,Customer 004,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,74,19.75,1461.5
+10077,Invoice,2023-11-23,Customer 028,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,106,27.33,2896.98
+10248,Invoice,2023-11-23,Customer 044,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,65,29.46,1914.9
+10698,Invoice,2023-11-24,Customer 030,Supermarket,Price Gun Labels,Labels,182,5.79,1053.78
+10164,Invoice,2023-11-25,Customer 004,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,67,30.76,2060.92
+10596,Invoice,2023-11-26,Customer 016,Wholesaler,EAS Security Tag,Security,357,3.0,1071.0
+10646,Invoice,2023-11-26,Customer 046,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,85,26.81,2278.85
+10694,Invoice,2023-11-27,Customer 049,Independent Store,POS Display Stand,Displays,2,178.0,356.0
+11400,Invoice,2023-11-27,Customer 021,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,22,32.48,714.56
+10325,Invoice,2023-11-27,Customer 037,Wholesaler,Barcode Labels 1000pc,Labels,43,37.51,1612.93
+11235,Invoice,2023-11-27,Customer 032,Hypermarket Chain,POS Display Stand,Displays,15,159.66,2394.9
+11048,Invoice,2023-11-29,Customer 031,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,85,19.22,1633.7
+10345,Invoice,2023-11-29,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,115,28.2,3243.0
+10380,Invoice,2023-11-29,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,42,20.72,870.24
+10297,Invoice,2023-11-29,Customer 037,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,92,27.19,2501.48
+10943,Invoice,2023-11-30,Customer 044,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,59,30.06,1773.54
+11038,Invoice,2023-11-30,Customer 015,Independent Store,EAS Label Sheet,Security,37,10.08,372.96
+10151,Invoice,2023-11-30,Customer 048,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,121,17.74,2146.54
+11496,Invoice,2023-11-30,Customer 026,Independent Store,EAS Security Tag,Security,112,3.41,381.92
+10492,Invoice,2023-12-01,Customer 054,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,82,19.4,1590.8
+10075,Invoice,2023-12-02,Customer 004,Supermarket,Price Gun Labels,Labels,165,5.53,912.45
+10468,Invoice,2023-12-03,Customer 036,Hypermarket Chain,Barcode Labels 1000pc,Labels,51,39.78,2028.78
+11107,Invoice,2023-12-03,Customer 045,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,133,28.85,3837.05
+11179,Invoice,2023-12-04,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,62,21.12,1309.44
+11313,Invoice,2023-12-04,Customer 031,Supermarket,POS Display Stand,Displays,6,165.26,991.56
+10848,Invoice,2023-12-05,Customer 032,Hypermarket Chain,Price Gun Labels,Labels,336,5.21,1750.56
+10938,Invoice,2023-12-05,Customer 001,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,165,18.29,3017.85
+11006,Invoice,2023-12-05,Customer 060,Independent Store,Barcode Labels 1000pc,Labels,14,43.96,615.44
+10529,Invoice,2023-12-06,Customer 047,Supermarket,EAS Security Tag,Security,271,3.36,910.56
+10273,Invoice,2023-12-09,Customer 023,Hypermarket Chain,EAS Security Tag,Security,498,3.09,1538.82
+10817,Invoice,2023-12-10,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,32,39.17,1253.44
+11087,Invoice,2023-12-10,Customer 007,Hypermarket Chain,EAS Security Tag,Security,540,3.14,1695.6
+11142,Invoice,2023-12-10,Customer 001,Hypermarket Chain,Price Gun Labels,Labels,344,5.22,1795.68
+10094,Invoice,2023-12-10,Customer 029,Independent Store,POS Display Stand,Displays,2,177.11,354.22
+11106,Invoice,2023-12-10,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,35,37.88,1325.8
+10756,Invoice,2023-12-11,Customer 014,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,142,17.48,2482.16
+10504,Invoice,2023-12-11,Customer 048,Wholesaler,Price Gun Labels,Labels,220,4.95,1089.0
+11037,Invoice,2023-12-11,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,60,21.8,1308.0
+11296,Invoice,2023-12-12,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,56,21.89,1225.84
+10587,Invoice,2023-12-12,Customer 040,Independent Store,Colored Paper Roll,Paper Rolls,11,25.43,279.73
+11138,Invoice,2023-12-12,Customer 016,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,95,26.92,2557.4
+10155,Invoice,2023-12-12,Customer 021,Independent Store,Barcode Labels 1000pc,Labels,17,44.2,751.4
+10837,Invoice,2023-12-12,Customer 027,Supermarket,Barcode Labels 1000pc,Labels,31,42.54,1318.74
+10215,Invoice,2023-12-13,Customer 054,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,81,19.38,1569.78
+10885,Invoice,2023-12-14,Customer 038,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,88,26.67,2346.96
+10131,Invoice,2023-12-14,Customer 012,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,94,27.77,2610.38
+11210,Invoice,2023-12-16,Customer 005,Supermarket,Price Gun Labels,Labels,189,5.8,1096.2
+11025,Invoice,2023-12-16,Customer 017,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,36,32.9,1184.4
+10339,Invoice,2023-12-16,Customer 023,Hypermarket Chain,POS Display Stand,Displays,10,163.03,1630.3
+11280,Invoice,2023-12-17,Customer 035,Wholesaler,Price Gun Labels,Labels,270,5.0,1350.0
+10965,Invoice,2023-12-17,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,47,21.38,1004.86
+11069,Invoice,2023-12-17,Customer 023,Hypermarket Chain,Colored Paper Roll,Paper Rolls,81,22.35,1810.35
+10784,Invoice,2023-12-18,Customer 052,Hypermarket Chain,EAS Label Sheet,Security,226,8.99,2031.74
+11362,Invoice,2023-12-20,Customer 055,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,98,19.43,1904.14
+10618,Invoice,2023-12-20,Customer 007,Hypermarket Chain,Price Gun Labels,Labels,325,5.23,1699.75
+10573,Invoice,2023-12-20,Customer 027,Supermarket,Colored Paper Roll,Paper Rolls,31,23.53,729.43
+10667,Invoice,2023-12-20,Customer 060,Independent Store,EAS Label Sheet,Security,59,10.07,594.13
+11060,Invoice,2023-12-22,Customer 019,Wholesaler,Barcode Labels 1000pc,Labels,33,39.21,1293.93
+10087,Invoice,2023-12-23,Customer 051,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,87,26.41,2297.67
+10379,Invoice,2023-12-25,Customer 012,Wholesaler,EAS Security Tag,Security,347,3.06,1061.82
+10834,Invoice,2023-12-25,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,33,37.83,1248.39
+10125,Invoice,2023-12-25,Customer 004,Supermarket,EAS Security Tag,Security,265,3.21,850.65
+10015,Invoice,2023-12-27,Customer 035,Wholesaler,Price Gun Labels,Labels,243,5.13,1246.59
+10400,Invoice,2023-12-29,Customer 050,Wholesaler,EAS Label Sheet,Security,145,8.45,1225.25
+11415,Invoice,2023-12-30,Customer 046,Wholesaler,EAS Label Sheet,Security,198,8.68,1718.64
+10031,Invoice,2023-12-31,Customer 012,Wholesaler,EAS Label Sheet,Security,168,8.36,1404.48
+10402,Invoice,2023-12-31,Customer 026,Independent Store,Barcode Labels 1000pc,Labels,10,44.02,440.2
+11445,Invoice,2023-12-31,Customer 054,Supermarket,EAS Security Tag,Security,263,3.39,891.57
+10731,Invoice,2023-12-31,Customer 042,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,84,27.37,2299.08
+11071,Invoice,2024-01-01,Customer 008,Independent Store,Colored Paper Roll,Paper Rolls,5,25.05,125.25
+11306,Invoice,2024-01-02,Customer 005,Supermarket,EAS Label Sheet,Security,72,9.42,678.24
+11189,Invoice,2024-01-02,Customer 024,Wholesaler,Price Gun Labels,Labels,145,5.14,745.3
+10977,Invoice,2024-01-02,Customer 039,Supermarket,EAS Security Tag,Security,164,3.37,552.68
+11302,Invoice,2024-01-03,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,21.73,847.47
+10941,Invoice,2024-01-03,Customer 044,Supermarket,Barcode Labels 1000pc,Labels,13,41.87,544.31
+10046,Invoice,2024-01-04,Customer 060,Independent Store,Price Gun Labels,Labels,56,5.89,329.84
+11461,Invoice,2024-01-04,Customer 007,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,89,28.25,2514.25
+10291,Invoice,2024-01-05,Customer 045,Hypermarket Chain,EAS Label Sheet,Security,149,9.02,1343.98
+11352,Invoice,2024-01-05,Customer 025,Wholesaler,POS Display Stand,Displays,8,152.2,1217.6
+11102,Invoice,2024-01-05,Customer 001,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,108,18.59,2007.72
+10947,Invoice,2024-01-06,Customer 040,Independent Store,Barcode Labels 1000pc,Labels,8,45.88,367.04
+11490,Invoice,2024-01-07,Customer 015,Independent Store,Colored Paper Roll,Paper Rolls,4,24.84,99.36
+10035,Invoice,2024-01-07,Customer 008,Independent Store,Price Gun Labels,Labels,64,6.15,393.6
+11086,Invoice,2024-01-08,Customer 034,Independent Store,Price Gun Labels,Labels,47,5.98,281.06
+10676,Invoice,2024-01-08,Customer 015,Independent Store,Price Gun Labels,Labels,47,5.94,279.18
+10644,Invoice,2024-01-09,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,27,21.47,579.69
+10084,Invoice,2024-01-10,Customer 058,Hypermarket Chain,Barcode Labels 1000pc,Labels,31,40.31,1249.61
+10884,Invoice,2024-01-10,Customer 018,Hypermarket Chain,POS Display Stand,Displays,8,158.29,1266.32
+10983,Invoice,2024-01-11,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,10,24.9,249.0
+10949,Invoice,2024-01-11,Customer 033,Hypermarket Chain,Price Gun Labels,Labels,205,5.33,1092.65
+10642,Invoice,2024-01-12,Customer 034,Independent Store,Price Gun Labels,Labels,46,6.11,281.06
+11469,Invoice,2024-01-12,Customer 001,Hypermarket Chain,Barcode Labels 1000pc,Labels,27,39.6,1069.2
+10993,Invoice,2024-01-12,Customer 004,Supermarket,Barcode Labels 1000pc,Labels,10,41.19,411.9
+10103,Invoice,2024-01-12,Customer 038,Wholesaler,Price Gun Labels,Labels,165,5.17,853.05
+10313,Invoice,2024-01-12,Customer 027,Supermarket,POS Display Stand,Displays,5,165.09,825.45
+11215,Invoice,2024-01-13,Customer 031,Supermarket,POS Display Stand,Displays,6,171.3,1027.8
+10295,Invoice,2024-01-13,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,29,38.87,1127.23
+11188,Invoice,2024-01-13,Customer 004,Supermarket,EAS Label Sheet,Security,79,9.32,736.28
+10059,Invoice,2024-01-14,Customer 028,Wholesaler,EAS Security Tag,Security,229,2.91,666.39
+10333,Invoice,2024-01-14,Customer 014,Wholesaler,POS Display Stand,Displays,6,156.21,937.26
+10743,Invoice,2024-01-14,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,21,38.45,807.45
+10710,Invoice,2024-01-15,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,25,23.5,587.5
+10917,Invoice,2024-01-15,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,44,29.46,1296.24
+10758,Invoice,2024-01-15,Customer 016,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,53,26.68,1414.04
+10187,Invoice,2024-01-15,Customer 016,Wholesaler,EAS Security Tag,Security,233,2.96,689.68
+11209,Invoice,2024-01-16,Customer 013,Independent Store,POS Display Stand,Displays,2,178.03,356.06
+11408,Invoice,2024-01-16,Customer 014,Wholesaler,Price Gun Labels,Labels,167,5.24,875.08
+10212,Invoice,2024-01-17,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,31.17,592.23
+10851,Invoice,2024-01-17,Customer 027,Supermarket,Price Gun Labels,Labels,111,5.66,628.26
+10217,Invoice,2024-01-17,Customer 013,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,15,31.15,467.25
+11182,Invoice,2024-01-20,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,25,37.72,943.0
+11079,Invoice,2024-01-20,Customer 056,Hypermarket Chain,Price Gun Labels,Labels,198,5.26,1041.48
+10825,Invoice,2024-01-20,Customer 047,Supermarket,EAS Security Tag,Security,167,3.21,536.07
+10440,Invoice,2024-01-21,Customer 009,Hypermarket Chain,POS Display Stand,Displays,10,156.14,1561.4
+10290,Invoice,2024-01-21,Customer 012,Wholesaler,POS Display Stand,Displays,5,153.05,765.25
+10579,Invoice,2024-01-21,Customer 039,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,63,19.75,1244.25
+11457,Invoice,2024-01-21,Customer 021,Independent Store,Price Gun Labels,Labels,67,6.02,403.34
+10169,Invoice,2024-01-22,Customer 020,Supermarket,EAS Label Sheet,Security,91,9.38,853.58
+11332,Invoice,2024-01-22,Customer 004,Supermarket,Colored Paper Roll,Paper Rolls,23,23.99,551.77
+10861,Invoice,2024-01-22,Customer 013,Independent Store,Barcode Labels 1000pc,Labels,8,45.97,367.76
+11291,Invoice,2024-01-22,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,71,28.58,2029.18
+11224,Invoice,2024-01-22,Customer 035,Wholesaler,EAS Label Sheet,Security,151,8.61,1300.11
+10356,Invoice,2024-01-23,Customer 020,Supermarket,POS Display Stand,Displays,2,168.1,336.2
+10178,Invoice,2024-01-24,Customer 028,Wholesaler,Barcode Labels 1000pc,Labels,20,38.03,760.6
+10744,Invoice,2024-01-25,Customer 060,Independent Store,Colored Paper Roll,Paper Rolls,6,24.77,148.62
+10149,Invoice,2024-01-26,Customer 023,Hypermarket Chain,Barcode Labels 1000pc,Labels,32,40.56,1297.92
+11267,Invoice,2024-01-26,Customer 020,Supermarket,EAS Label Sheet,Security,88,9.17,806.96
+10481,Invoice,2024-01-26,Customer 045,Hypermarket Chain,Price Gun Labels,Labels,204,5.31,1083.24
+10140,Invoice,2024-01-27,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,51,27.35,1394.85
+11081,Invoice,2024-01-27,Customer 032,Hypermarket Chain,EAS Security Tag,Security,263,3.13,823.19
+11325,Invoice,2024-01-28,Customer 009,Hypermarket Chain,POS Display Stand,Displays,7,158.37,1108.59
+10549,Invoice,2024-01-28,Customer 034,Independent Store,Barcode Labels 1000pc,Labels,5,43.82,219.1
+10718,Invoice,2024-01-29,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,20,22.8,456.0
+10437,Invoice,2024-01-29,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,158,8.54,1349.32
+11452,Invoice,2024-01-30,Customer 001,Hypermarket Chain,Price Gun Labels,Labels,217,5.18,1124.06
+10098,Invoice,2024-01-30,Customer 045,Hypermarket Chain,POS Display Stand,Displays,12,162.37,1948.44
+11051,Invoice,2024-01-31,Customer 046,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,57,18.2,1037.4
+11366,Invoice,2024-02-01,Customer 028,Wholesaler,POS Display Stand,Displays,6,154.91,929.46
+10021,Invoice,2024-02-01,Customer 030,Supermarket,EAS Security Tag,Security,163,3.29,536.27
+10921,Invoice,2024-02-01,Customer 019,Wholesaler,Barcode Labels 1000pc,Labels,26,38.44,999.44
+10973,Invoice,2024-02-02,Customer 041,Hypermarket Chain,EAS Security Tag,Security,315,3.12,982.8
+11308,Invoice,2024-02-03,Customer 043,Independent Store,Colored Paper Roll,Paper Rolls,7,24.78,173.46
+10805,Invoice,2024-02-04,Customer 004,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,26,30.97,805.22
+10883,Invoice,2024-02-05,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,7,25.63,179.41
+10514,Invoice,2024-02-06,Customer 058,Hypermarket Chain,POS Display Stand,Displays,10,161.53,1615.3
+10582,Invoice,2024-02-06,Customer 058,Hypermarket Chain,POS Display Stand,Displays,6,162.46,974.76
+10807,Invoice,2024-02-07,Customer 013,Independent Store,Barcode Labels 1000pc,Labels,6,44.07,264.42
+10979,Invoice,2024-02-07,Customer 033,Hypermarket Chain,EAS Security Tag,Security,335,3.12,1045.2
+10761,Invoice,2024-02-07,Customer 002,Wholesaler,POS Display Stand,Displays,4,155.23,620.92
+10748,Invoice,2024-02-07,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,30,24.12,723.6
+10693,Invoice,2024-02-07,Customer 037,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,81,17.58,1423.98
+10966,Invoice,2024-02-07,Customer 003,Independent Store,EAS Label Sheet,Security,41,9.87,404.67
+10173,Invoice,2024-02-08,Customer 056,Hypermarket Chain,POS Display Stand,Displays,4,159.66,638.64
+10940,Invoice,2024-02-09,Customer 008,Independent Store,EAS Security Tag,Security,72,3.44,247.68
+10610,Invoice,2024-02-09,Customer 039,Supermarket,Colored Paper Roll,Paper Rolls,22,23.92,526.24
+10920,Invoice,2024-02-10,Customer 037,Wholesaler,Barcode Labels 1000pc,Labels,25,38.13,953.25
+10894,Invoice,2024-02-10,Customer 016,Wholesaler,Barcode Labels 1000pc,Labels,18,38.2,687.6
+10224,Invoice,2024-02-10,Customer 022,Supermarket,Colored Paper Roll,Paper Rolls,19,22.93,435.67
+10106,Invoice,2024-02-11,Customer 014,Wholesaler,EAS Label Sheet,Security,138,8.26,1139.88
+11468,Invoice,2024-02-11,Customer 003,Independent Store,Colored Paper Roll,Paper Rolls,7,25.67,179.69
+10484,Invoice,2024-02-13,Customer 029,Independent Store,EAS Label Sheet,Security,39,10.25,399.75
+10115,Invoice,2024-02-14,Customer 033,Hypermarket Chain,Colored Paper Roll,Paper Rolls,51,22.32,1138.32
+10729,Invoice,2024-02-14,Customer 042,Wholesaler,EAS Label Sheet,Security,108,8.28,894.24
+10576,Invoice,2024-02-14,Customer 034,Independent Store,POS Display Stand,Displays,2,178.34,356.68
+10320,Invoice,2024-02-14,Customer 005,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,46,30.53,1404.38
+10357,Invoice,2024-02-16,Customer 059,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,21,32.34,679.14
+11204,Invoice,2024-02-16,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,164,8.72,1430.08
+10226,Invoice,2024-02-16,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,14,43.39,607.46
+10436,Invoice,2024-02-16,Customer 024,Wholesaler,Barcode Labels 1000pc,Labels,31,38.55,1195.05
+10818,Invoice,2024-02-19,Customer 027,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,54,19.75,1066.5
+10144,Invoice,2024-02-19,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,30,21.63,648.9
+10101,Invoice,2024-02-19,Customer 056,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,101,18.63,1881.63
+10627,Invoice,2024-02-20,Customer 036,Hypermarket Chain,Barcode Labels 1000pc,Labels,27,39.68,1071.36
+10404,Invoice,2024-02-20,Customer 034,Independent Store,Price Gun Labels,Labels,43,6.08,261.44
+10765,Invoice,2024-02-20,Customer 014,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,53,26.89,1425.17
+10976,Invoice,2024-02-21,Customer 055,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,54,30.21,1631.34
+11357,Invoice,2024-02-21,Customer 008,Independent Store,POS Display Stand,Displays,2,183.29,366.58
+10422,Invoice,2024-02-22,Customer 051,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,77,17.94,1381.38
+10450,Invoice,2024-02-22,Customer 055,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,44,29.7,1306.8
+11058,Invoice,2024-02-22,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,25,31.81,795.25
+10279,Invoice,2024-02-23,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,150,8.96,1344.0
+10058,Invoice,2024-02-23,Customer 001,Hypermarket Chain,EAS Security Tag,Security,325,3.14,1020.5
+11150,Invoice,2024-02-25,Customer 044,Supermarket,Barcode Labels 1000pc,Labels,20,42.67,853.4
+11435,Invoice,2024-02-25,Customer 001,Hypermarket Chain,EAS Security Tag,Security,338,3.12,1054.56
+10632,Invoice,2024-02-25,Customer 007,Hypermarket Chain,POS Display Stand,Displays,8,160.66,1285.28
+11126,Invoice,2024-02-25,Customer 015,Independent Store,Price Gun Labels,Labels,62,6.11,378.82
+10153,Invoice,2024-02-25,Customer 037,Wholesaler,POS Display Stand,Displays,4,149.91,599.64
+10891,Invoice,2024-02-25,Customer 050,Wholesaler,EAS Label Sheet,Security,131,8.56,1121.36
+10454,Invoice,2024-02-25,Customer 060,Independent Store,Colored Paper Roll,Paper Rolls,15,25.51,382.65
+11290,Invoice,2024-02-25,Customer 045,Hypermarket Chain,POS Display Stand,Displays,10,154.65,1546.5
+11448,Invoice,2024-02-26,Customer 033,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,91,28.03,2550.73
+11243,Invoice,2024-02-26,Customer 040,Independent Store,Barcode Labels 1000pc,Labels,8,44.79,358.32
+10503,Invoice,2024-02-27,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,83,28.44,2360.52
+11336,Invoice,2024-02-27,Customer 015,Independent Store,POS Display Stand,Displays,3,180.1,540.3
+11463,Invoice,2024-02-27,Customer 040,Independent Store,EAS Label Sheet,Security,36,10.01,360.36
+11178,Invoice,2024-02-27,Customer 005,Supermarket,Price Gun Labels,Labels,116,5.74,665.84
+11387,Invoice,2024-02-28,Customer 043,Independent Store,Colored Paper Roll,Paper Rolls,12,25.55,306.6
+11021,Invoice,2024-02-28,Customer 002,Wholesaler,Colored Paper Roll,Paper Rolls,36,20.78,748.08
+10237,Invoice,2024-02-29,Customer 041,Hypermarket Chain,EAS Security Tag,Security,325,3.01,978.25
+10886,Invoice,2024-02-29,Customer 025,Wholesaler,EAS Security Tag,Security,234,2.96,692.64
+11137,Invoice,2024-02-29,Customer 060,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,31.89,765.36
+11167,Invoice,2024-03-01,Customer 002,Wholesaler,POS Display Stand,Displays,10,156.21,1562.1
+10458,Invoice,2024-03-01,Customer 019,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,65,27.6,1794.0
+10222,Invoice,2024-03-03,Customer 048,Wholesaler,EAS Security Tag,Security,255,2.9,739.5
+11263,Invoice,2024-03-04,Customer 014,Wholesaler,Barcode Labels 1000pc,Labels,24,38.21,917.04
+10420,Invoice,2024-03-04,Customer 053,Supermarket,EAS Security Tag,Security,195,3.28,639.6
+11347,Invoice,2024-03-06,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,6,46.19,277.14
+10617,Invoice,2024-03-06,Customer 005,Supermarket,Price Gun Labels,Labels,147,5.6,823.2
+10119,Invoice,2024-03-06,Customer 048,Wholesaler,Price Gun Labels,Labels,189,5.19,980.91
+11026,Invoice,2024-03-06,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,40,21.6,864.0
+10754,Invoice,2024-03-07,Customer 057,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,24,32.76,786.24
+11345,Invoice,2024-03-07,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,28,38.58,1080.24
+10116,Invoice,2024-03-07,Customer 013,Independent Store,EAS Label Sheet,Security,38,9.89,375.82
+10878,Invoice,2024-03-08,Customer 044,Supermarket,EAS Label Sheet,Security,73,9.46,690.58
+10426,Invoice,2024-03-08,Customer 058,Hypermarket Chain,Colored Paper Roll,Paper Rolls,44,22.29,980.76
+10258,Invoice,2024-03-09,Customer 045,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,94,28.97,2723.18
+11165,Invoice,2024-03-10,Customer 048,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,62,26.55,1646.1
+10042,Invoice,2024-03-10,Customer 029,Independent Store,Colored Paper Roll,Paper Rolls,14,24.47,342.58
+10562,Invoice,2024-03-10,Customer 019,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,71,27.72,1968.12
+10142,Invoice,2024-03-11,Customer 004,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,57,30.28,1725.96
+11104,Invoice,2024-03-12,Customer 037,Wholesaler,Colored Paper Roll,Paper Rolls,40,21.13,845.2
+10391,Invoice,2024-03-13,Customer 046,Wholesaler,Price Gun Labels,Labels,180,5.2,936.0
+11342,Invoice,2024-03-14,Customer 056,Hypermarket Chain,Colored Paper Roll,Paper Rolls,48,21.78,1045.44
+10210,Invoice,2024-03-15,Customer 056,Hypermarket Chain,Colored Paper Roll,Paper Rolls,40,22.34,893.6
+11020,Invoice,2024-03-15,Customer 029,Independent Store,EAS Label Sheet,Security,45,10.1,454.5
+10289,Invoice,2024-03-16,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,53,30.76,1630.28
+11493,Invoice,2024-03-16,Customer 015,Independent Store,POS Display Stand,Displays,1,178.31,178.31
+10624,Invoice,2024-03-16,Customer 055,Supermarket,EAS Label Sheet,Security,92,9.3,855.6
+10134,Invoice,2024-03-17,Customer 059,Independent Store,POS Display Stand,Displays,2,183.23,366.46
+10442,Invoice,2024-03-17,Customer 041,Hypermarket Chain,Colored Paper Roll,Paper Rolls,28,22.2,621.6
+10163,Invoice,2024-03-17,Customer 025,Wholesaler,POS Display Stand,Displays,5,152.21,761.05
+10742,Invoice,2024-03-18,Customer 055,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,35,30.24,1058.4
+10523,Invoice,2024-03-19,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,180,8.62,1551.6
+10547,Invoice,2024-03-20,Customer 052,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,122,18.64,2274.08
+11424,Invoice,2024-03-20,Customer 019,Wholesaler,POS Display Stand,Displays,5,157.2,786.0
+10607,Invoice,2024-03-20,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,50,29.73,1486.5
+10186,Invoice,2024-03-21,Customer 035,Wholesaler,Price Gun Labels,Labels,181,5.25,950.25
+10487,Invoice,2024-03-22,Customer 039,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,71,19.67,1396.57
+10713,Invoice,2024-03-22,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,48,30.62,1469.76
+10957,Invoice,2024-03-23,Customer 002,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,91,17.7,1610.7
+10820,Invoice,2024-03-23,Customer 058,Hypermarket Chain,Barcode Labels 1000pc,Labels,33,39.03,1287.99
+10074,Invoice,2024-03-23,Customer 045,Hypermarket Chain,EAS Label Sheet,Security,184,9.0,1656.0
+10334,Invoice,2024-03-24,Customer 004,Supermarket,POS Display Stand,Displays,4,171.53,686.12
+10764,Invoice,2024-03-24,Customer 031,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,50,29.51,1475.5
+10988,Invoice,2024-03-25,Customer 059,Independent Store,EAS Label Sheet,Security,39,10.01,390.39
+10890,Invoice,2024-03-25,Customer 053,Supermarket,Price Gun Labels,Labels,126,5.57,701.82
+11255,Invoice,2024-03-25,Customer 034,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,27,32.37,873.99
+10929,Invoice,2024-03-25,Customer 037,Wholesaler,Barcode Labels 1000pc,Labels,28,37.26,1043.28
+10160,Invoice,2024-03-26,Customer 045,Hypermarket Chain,EAS Security Tag,Security,339,3.02,1023.78
+10255,Invoice,2024-03-26,Customer 023,Hypermarket Chain,Colored Paper Roll,Paper Rolls,48,21.91,1051.68
+11161,Invoice,2024-03-27,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,36,21.1,759.6
+11499,Invoice,2024-03-27,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,25,41.35,1033.75
+10651,Invoice,2024-03-28,Customer 058,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,102,18.96,1933.92
+11198,Invoice,2024-03-29,Customer 044,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,64,19.45,1244.8
+11343,Invoice,2024-03-29,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,100,28.56,2856.0
+10664,Invoice,2024-03-29,Customer 010,Hypermarket Chain,Price Gun Labels,Labels,234,5.16,1207.44
+10108,Invoice,2024-03-30,Customer 007,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,95,27.99,2659.05
+11482,Invoice,2024-03-30,Customer 017,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,29,21.04,610.16
+10989,Invoice,2024-03-31,Customer 053,Supermarket,POS Display Stand,Displays,6,170.05,1020.3
+10802,Invoice,2024-03-31,Customer 039,Supermarket,Colored Paper Roll,Paper Rolls,21,23.17,486.57
+10424,Invoice,2024-04-01,Customer 048,Wholesaler,POS Display Stand,Displays,6,153.85,923.1
+10685,Invoice,2024-04-02,Customer 009,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,74,28.15,2083.1
+10191,Invoice,2024-04-02,Customer 051,Wholesaler,EAS Security Tag,Security,264,2.94,776.16
+11118,Invoice,2024-04-02,Customer 033,Hypermarket Chain,POS Display Stand,Displays,9,158.63,1427.67
+10658,Invoice,2024-04-03,Customer 026,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,30,20.78,623.4
+11442,Invoice,2024-04-03,Customer 019,Wholesaler,Price Gun Labels,Labels,206,5.19,1069.14
+10099,Invoice,2024-04-04,Customer 021,Independent Store,Price Gun Labels,Labels,51,5.89,300.39
+10275,Invoice,2024-04-04,Customer 007,Hypermarket Chain,POS Display Stand,Displays,7,161.58,1131.06
+10452,Invoice,2024-04-05,Customer 033,Hypermarket Chain,Price Gun Labels,Labels,249,5.19,1292.31
+11091,Invoice,2024-04-06,Customer 048,Wholesaler,POS Display Stand,Displays,9,152.84,1375.56
+10924,Invoice,2024-04-07,Customer 022,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,62,19.48,1207.76
+11318,Invoice,2024-04-08,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,32,31.73,1015.36
+10961,Invoice,2024-04-08,Customer 011,Independent Store,EAS Security Tag,Security,81,3.54,286.74
+10522,Invoice,2024-04-09,Customer 035,Wholesaler,POS Display Stand,Displays,11,155.6,1711.6
+11315,Invoice,2024-04-09,Customer 054,Supermarket,Price Gun Labels,Labels,154,5.58,859.32
+11307,Invoice,2024-04-09,Customer 044,Supermarket,Price Gun Labels,Labels,138,5.67,782.46
+11455,Invoice,2024-04-09,Customer 041,Hypermarket Chain,Colored Paper Roll,Paper Rolls,36,22.58,812.88
+11380,Invoice,2024-04-10,Customer 024,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,70,27.66,1936.2
+10913,Invoice,2024-04-10,Customer 049,Independent Store,EAS Label Sheet,Security,36,9.88,355.68
+10447,Invoice,2024-04-10,Customer 010,Hypermarket Chain,POS Display Stand,Displays,11,153.95,1693.45
+10308,Invoice,2024-04-11,Customer 019,Wholesaler,EAS Security Tag,Security,288,2.95,849.6
+10478,Invoice,2024-04-11,Customer 006,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,62,27.5,1705.0
+11066,Invoice,2024-04-11,Customer 002,Wholesaler,EAS Security Tag,Security,280,3.04,851.2
+10515,Invoice,2024-04-12,Customer 010,Hypermarket Chain,EAS Label Sheet,Security,178,8.58,1527.24
+10595,Invoice,2024-04-12,Customer 020,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,80,20.09,1607.2
+11440,Invoice,2024-04-12,Customer 006,Wholesaler,POS Display Stand,Displays,7,153.61,1075.27
+11253,Invoice,2024-04-13,Customer 022,Supermarket,Colored Paper Roll,Paper Rolls,19,23.54,447.26
+10901,Invoice,2024-04-13,Customer 022,Supermarket,Price Gun Labels,Labels,139,5.49,763.11
+10907,Invoice,2024-04-13,Customer 011,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,20,20.94,418.8
+10316,Invoice,2024-04-13,Customer 024,Wholesaler,Colored Paper Roll,Paper Rolls,39,21.77,849.03
+10282,Invoice,2024-04-14,Customer 032,Hypermarket Chain,Price Gun Labels,Labels,247,5.2,1284.4
+11276,Invoice,2024-04-14,Customer 012,Wholesaler,POS Display Stand,Displays,5,151.29,756.45
+11186,Invoice,2024-04-14,Customer 049,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,29,20.86,604.94
+11488,Invoice,2024-04-14,Customer 043,Independent Store,Barcode Labels 1000pc,Labels,10,43.78,437.8
+10801,Invoice,2024-04-15,Customer 018,Hypermarket Chain,EAS Label Sheet,Security,195,8.59,1675.05
+11011,Invoice,2024-04-15,Customer 004,Supermarket,Price Gun Labels,Labels,142,5.74,815.08
+11125,Invoice,2024-04-15,Customer 027,Supermarket,EAS Security Tag,Security,202,3.36,678.72
+10330,Invoice,2024-04-15,Customer 033,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,103,28.52,2937.56
+11392,Invoice,2024-04-17,Customer 006,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,70,27.92,1954.4
+11397,Invoice,2024-04-18,Customer 060,Independent Store,EAS Label Sheet,Security,35,10.26,359.1
+10804,Invoice,2024-04-19,Customer 043,Independent Store,POS Display Stand,Displays,2,176.99,353.98
+11163,Invoice,2024-04-19,Customer 042,Wholesaler,EAS Label Sheet,Security,149,8.31,1238.19
+11459,Invoice,2024-04-20,Customer 015,Independent Store,Barcode Labels 1000pc,Labels,9,44.82,403.38
+10016,Invoice,2024-04-20,Customer 006,Wholesaler,Price Gun Labels,Labels,181,5.1,923.1
+10686,Invoice,2024-04-21,Customer 059,Independent Store,Colored Paper Roll,Paper Rolls,10,24.6,246.0
+10491,Invoice,2024-04-21,Customer 007,Hypermarket Chain,EAS Label Sheet,Security,215,8.86,1904.9
+10798,Invoice,2024-04-21,Customer 023,Hypermarket Chain,Colored Paper Roll,Paper Rolls,43,21.63,930.09
+10359,Invoice,2024-04-22,Customer 022,Supermarket,Colored Paper Roll,Paper Rolls,31,23.1,716.1
+10384,Invoice,2024-04-22,Customer 007,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,131,18.98,2486.38
+11014,Invoice,2024-04-22,Customer 021,Independent Store,EAS Label Sheet,Security,34,10.01,340.34
+10609,Invoice,2024-04-22,Customer 033,Hypermarket Chain,EAS Security Tag,Security,351,3.15,1105.65
+11487,Invoice,2024-04-22,Customer 039,Supermarket,Colored Paper Roll,Paper Rolls,19,23.82,452.58
+10873,Invoice,2024-04-22,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,22,42.05,925.1
+10832,Invoice,2024-04-24,Customer 047,Supermarket,EAS Label Sheet,Security,103,9.61,989.83
+10846,Invoice,2024-04-24,Customer 008,Independent Store,EAS Security Tag,Security,96,3.55,340.8
+10534,Invoice,2024-04-24,Customer 036,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,130,18.67,2427.1
+10137,Invoice,2024-04-26,Customer 002,Wholesaler,Price Gun Labels,Labels,193,5.04,972.72
+10859,Invoice,2024-04-26,Customer 057,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,31.95,607.05
+10528,Invoice,2024-04-26,Customer 015,Independent Store,Colored Paper Roll,Paper Rolls,14,24.56,343.84
+11008,Invoice,2024-04-27,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,186,8.94,1662.84
+11170,Invoice,2024-04-27,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,97,27.69,2685.93
+11486,Invoice,2024-04-27,Customer 059,Independent Store,Barcode Labels 1000pc,Labels,8,45.66,365.28
+11063,Invoice,2024-04-28,Customer 005,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,54,19.73,1065.42
+11211,Invoice,2024-04-28,Customer 050,Wholesaler,Colored Paper Roll,Paper Rolls,39,21.46,836.94
+10872,Invoice,2024-04-29,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,21.92,854.88
+11351,Invoice,2024-04-29,Customer 042,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,74,26.86,1987.64
+10182,Invoice,2024-04-29,Customer 044,Supermarket,Colored Paper Roll,Paper Rolls,22,23.89,525.58
+11192,Invoice,2024-04-30,Customer 020,Supermarket,Colored Paper Roll,Paper Rolls,23,23.88,549.24
+10564,Invoice,2024-04-30,Customer 039,Supermarket,EAS Security Tag,Security,192,3.23,620.16
+10959,Invoice,2024-05-01,Customer 025,Wholesaler,EAS Label Sheet,Security,131,8.3,1087.3
+10023,Invoice,2024-05-01,Customer 002,Wholesaler,Price Gun Labels,Labels,167,5.17,863.39
+11449,Invoice,2024-05-01,Customer 044,Supermarket,EAS Security Tag,Security,195,3.25,633.75
+11436,Invoice,2024-05-02,Customer 026,Independent Store,Price Gun Labels,Labels,52,5.93,308.36
+10371,Invoice,2024-05-03,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,31,39.07,1211.17
+10670,Invoice,2024-05-03,Customer 031,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,75,20.12,1509.0
+10089,Invoice,2024-05-03,Customer 052,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,116,19.03,2207.48
+10002,Invoice,2024-05-04,Customer 034,Independent Store,POS Display Stand,Displays,4,178.78,715.12
+10451,Invoice,2024-05-04,Customer 026,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,13,32.74,425.62
+10905,Invoice,2024-05-05,Customer 008,Independent Store,EAS Security Tag,Security,80,3.51,280.8
+10055,Invoice,2024-05-05,Customer 023,Hypermarket Chain,POS Display Stand,Displays,13,159.49,2073.37
+10421,Invoice,2024-05-05,Customer 020,Supermarket,Barcode Labels 1000pc,Labels,15,42.25,633.75
+10262,Invoice,2024-05-06,Customer 047,Supermarket,POS Display Stand,Displays,6,171.69,1030.14
+10697,Invoice,2024-05-06,Customer 050,Wholesaler,POS Display Stand,Displays,7,153.43,1074.01
+11498,Invoice,2024-05-06,Customer 014,Wholesaler,Barcode Labels 1000pc,Labels,29,38.5,1116.5
+10629,Invoice,2024-05-06,Customer 002,Wholesaler,Barcode Labels 1000pc,Labels,24,37.67,904.08
+10500,Invoice,2024-05-07,Customer 010,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,107,18.87,2019.09
+10631,Invoice,2024-05-08,Customer 018,Hypermarket Chain,POS Display Stand,Displays,8,157.26,1258.08
+10709,Invoice,2024-05-08,Customer 040,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,31,21.52,667.12
+10767,Invoice,2024-05-08,Customer 050,Wholesaler,POS Display Stand,Displays,5,156.14,780.7
+11238,Invoice,2024-05-09,Customer 055,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,63,19.43,1224.09
+11453,Invoice,2024-05-10,Customer 033,Hypermarket Chain,EAS Label Sheet,Security,194,8.91,1728.54
+11206,Invoice,2024-05-10,Customer 044,Supermarket,POS Display Stand,Displays,6,166.81,1000.86
+11379,Invoice,2024-05-10,Customer 042,Wholesaler,EAS Label Sheet,Security,146,8.27,1207.42
+10216,Invoice,2024-05-11,Customer 019,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,74,17.77,1314.98
+10769,Invoice,2024-05-12,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,22,32.62,717.64
+11460,Invoice,2024-05-12,Customer 038,Wholesaler,Colored Paper Roll,Paper Rolls,24,21.85,524.4
+10904,Invoice,2024-05-13,Customer 013,Independent Store,Price Gun Labels,Labels,60,6.17,370.2
+10276,Invoice,2024-05-13,Customer 001,Hypermarket Chain,Price Gun Labels,Labels,223,5.21,1161.83
+11381,Invoice,2024-05-13,Customer 010,Hypermarket Chain,POS Display Stand,Displays,18,156.87,2823.66
+11133,Invoice,2024-05-13,Customer 045,Hypermarket Chain,EAS Label Sheet,Security,161,8.95,1440.95
+10788,Invoice,2024-05-14,Customer 029,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,23,32.47,746.81
+11128,Invoice,2024-05-14,Customer 001,Hypermarket Chain,Colored Paper Roll,Paper Rolls,41,21.99,901.59
+10486,Invoice,2024-05-14,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,36,21.09,759.24
+10502,Invoice,2024-05-15,Customer 016,Wholesaler,EAS Security Tag,Security,258,2.99,771.42
+11492,Invoice,2024-05-15,Customer 039,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,47,29.76,1398.72
+10154,Invoice,2024-05-15,Customer 019,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,110,17.42,1916.2
+10971,Invoice,2024-05-15,Customer 012,Wholesaler,EAS Label Sheet,Security,146,8.31,1213.26
+10638,Invoice,2024-05-15,Customer 060,Independent Store,EAS Label Sheet,Security,34,10.1,343.4
+11413,Invoice,2024-05-15,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,243,5.25,1275.75
+10635,Invoice,2024-05-16,Customer 021,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,30,21.05,631.5
+10808,Invoice,2024-05-16,Customer 018,Hypermarket Chain,Barcode Labels 1000pc,Labels,35,39.79,1392.65
+11046,Invoice,2024-05-17,Customer 029,Independent Store,Price Gun Labels,Labels,68,5.96,405.28
+10867,Invoice,2024-05-18,Customer 020,Supermarket,Barcode Labels 1000pc,Labels,20,42.21,844.2
+11075,Invoice,2024-05-18,Customer 010,Hypermarket Chain,Price Gun Labels,Labels,253,5.41,1368.73
+10455,Invoice,2024-05-19,Customer 052,Hypermarket Chain,EAS Security Tag,Security,354,3.08,1090.32
+11003,Invoice,2024-05-19,Customer 015,Independent Store,Price Gun Labels,Labels,57,5.85,333.45
+11412,Invoice,2024-05-19,Customer 043,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,21,32.76,687.96
+10845,Invoice,2024-05-19,Customer 010,Hypermarket Chain,EAS Security Tag,Security,354,3.01,1065.54
+11252,Invoice,2024-05-19,Customer 024,Wholesaler,Colored Paper Roll,Paper Rolls,22,20.94,460.68
+11122,Invoice,2024-05-20,Customer 037,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,89,18.15,1615.35
+10079,Invoice,2024-05-20,Customer 039,Supermarket,EAS Security Tag,Security,191,3.22,615.02
+10752,Invoice,2024-05-20,Customer 015,Independent Store,Barcode Labels 1000pc,Labels,11,44.82,493.02
+11036,Invoice,2024-05-21,Customer 014,Wholesaler,Price Gun Labels,Labels,160,4.96,793.6
+11467,Invoice,2024-05-22,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,10,46.12,461.2
+10578,Invoice,2024-05-22,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,36,22.52,810.72
+11369,Invoice,2024-05-24,Customer 040,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,19,32.16,611.04
+10109,Invoice,2024-05-26,Customer 052,Hypermarket Chain,POS Display Stand,Displays,11,156.9,1725.9
+10078,Invoice,2024-05-26,Customer 033,Hypermarket Chain,Colored Paper Roll,Paper Rolls,59,22.01,1298.59
+10724,Invoice,2024-05-26,Customer 053,Supermarket,Colored Paper Roll,Paper Rolls,32,22.94,734.08
+11164,Invoice,2024-05-28,Customer 056,Hypermarket Chain,Colored Paper Roll,Paper Rolls,43,22.42,964.06
+10785,Invoice,2024-05-28,Customer 031,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,45,29.23,1315.35
+11114,Invoice,2024-05-28,Customer 008,Independent Store,EAS Security Tag,Security,90,3.44,309.6
+10870,Invoice,2024-05-29,Customer 017,Independent Store,EAS Security Tag,Security,86,3.43,294.98
+10394,Invoice,2024-05-29,Customer 043,Independent Store,Colored Paper Roll,Paper Rolls,13,24.69,320.97
+10246,Invoice,2024-05-30,Customer 027,Supermarket,Barcode Labels 1000pc,Labels,19,41.95,797.05
+11116,Invoice,2024-05-30,Customer 031,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,51,29.49,1503.99
+10737,Invoice,2024-05-31,Customer 054,Supermarket,EAS Label Sheet,Security,94,9.57,899.58
+10722,Invoice,2024-05-31,Customer 013,Independent Store,Colored Paper Roll,Paper Rolls,8,25.08,200.64
+11368,Invoice,2024-05-31,Customer 016,Wholesaler,EAS Security Tag,Security,266,2.9,771.4
+10467,Invoice,2024-06-01,Customer 009,Hypermarket Chain,Colored Paper Roll,Paper Rolls,44,21.7,954.8
+10244,Invoice,2024-06-01,Customer 008,Independent Store,EAS Label Sheet,Security,53,10.18,539.54
+10389,Invoice,2024-06-03,Customer 036,Hypermarket Chain,EAS Security Tag,Security,340,3.09,1050.6
+10612,Invoice,2024-06-03,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,191,9.05,1728.55
+10302,Invoice,2024-06-03,Customer 027,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,67,19.71,1320.57
+10533,Invoice,2024-06-03,Customer 012,Wholesaler,Price Gun Labels,Labels,159,5.16,820.44
+11024,Invoice,2024-06-04,Customer 002,Wholesaler,POS Display Stand,Displays,5,150.8,754.0
+10540,Invoice,2024-06-04,Customer 005,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,38,30.26,1149.88
+10775,Invoice,2024-06-04,Customer 059,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,26,32.53,845.78
+10479,Invoice,2024-06-05,Customer 022,Supermarket,EAS Label Sheet,Security,110,9.59,1054.9
+10855,Invoice,2024-06-05,Customer 007,Hypermarket Chain,Barcode Labels 1000pc,Labels,34,38.84,1320.56
+11191,Invoice,2024-06-05,Customer 040,Independent Store,Barcode Labels 1000pc,Labels,10,44.75,447.5
+10840,Invoice,2024-06-06,Customer 022,Supermarket,EAS Security Tag,Security,189,3.27,618.03
+10512,Invoice,2024-06-07,Customer 014,Wholesaler,EAS Label Sheet,Security,129,8.3,1070.7
+10513,Invoice,2024-06-08,Customer 053,Supermarket,EAS Label Sheet,Security,73,9.15,667.95
+10110,Invoice,2024-06-08,Customer 027,Supermarket,EAS Security Tag,Security,179,3.3,590.7
+10799,Invoice,2024-06-08,Customer 042,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,78,17.81,1389.18
+11419,Invoice,2024-06-08,Customer 016,Wholesaler,EAS Security Tag,Security,243,3.06,743.58
+10602,Invoice,2024-06-08,Customer 014,Wholesaler,Price Gun Labels,Labels,163,5.07,826.41
+11093,Invoice,2024-06-10,Customer 054,Supermarket,EAS Security Tag,Security,198,3.35,663.3
+11481,Invoice,2024-06-10,Customer 053,Supermarket,POS Display Stand,Displays,4,166.76,667.04
+10998,Invoice,2024-06-10,Customer 015,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,29,20.6,597.4
+10936,Invoice,2024-06-11,Customer 045,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,96,28.49,2735.04
+10930,Invoice,2024-06-12,Customer 042,Wholesaler,Barcode Labels 1000pc,Labels,28,39.2,1097.6
+10726,Invoice,2024-06-13,Customer 025,Wholesaler,POS Display Stand,Displays,6,150.29,901.74
+11130,Invoice,2024-06-13,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,28,38.8,1086.4
+11173,Invoice,2024-06-15,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,16,23.58,377.28
+11277,Invoice,2024-06-15,Customer 030,Supermarket,EAS Label Sheet,Security,87,9.27,806.49
+10546,Invoice,2024-06-15,Customer 057,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,14,31.41,439.74
+10396,Invoice,2024-06-16,Customer 005,Supermarket,EAS Label Sheet,Security,112,9.38,1050.56
+10337,Invoice,2024-06-16,Customer 044,Supermarket,EAS Security Tag,Security,210,3.23,678.3
+10704,Invoice,2024-06-17,Customer 018,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,115,18.52,2129.8
+11033,Invoice,2024-06-17,Customer 019,Wholesaler,Barcode Labels 1000pc,Labels,32,39.38,1260.16
+10526,Invoice,2024-06-18,Customer 009,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,125,18.89,2361.25
+11076,Invoice,2024-06-19,Customer 050,Wholesaler,Barcode Labels 1000pc,Labels,28,37.75,1057.0
+10900,Invoice,2024-06-20,Customer 019,Wholesaler,EAS Label Sheet,Security,134,8.41,1126.94
+10782,Invoice,2024-06-20,Customer 025,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,90,17.57,1581.3
+10781,Invoice,2024-06-20,Customer 026,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,25,21.44,536.0
+11261,Invoice,2024-06-20,Customer 032,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,108,19.02,2054.16
+10307,Invoice,2024-06-21,Customer 008,Independent Store,EAS Label Sheet,Security,45,10.23,460.35
+11009,Invoice,2024-06-21,Customer 024,Wholesaler,EAS Label Sheet,Security,126,8.6,1083.6
+10669,Invoice,2024-06-21,Customer 025,Wholesaler,Barcode Labels 1000pc,Labels,28,37.96,1062.88
+10403,Invoice,2024-06-22,Customer 035,Wholesaler,EAS Security Tag,Security,260,2.95,767.0
+11443,Invoice,2024-06-24,Customer 009,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,86,28.46,2447.56
+10460,Invoice,2024-06-24,Customer 048,Wholesaler,Colored Paper Roll,Paper Rolls,34,21.26,722.84
+10034,Invoice,2024-06-24,Customer 006,Wholesaler,Barcode Labels 1000pc,Labels,23,38.22,879.06
+11212,Invoice,2024-06-24,Customer 026,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,34,21.19,720.46
+11360,Invoice,2024-06-25,Customer 021,Independent Store,Colored Paper Roll,Paper Rolls,7,24.57,171.99
+11363,Invoice,2024-06-25,Customer 016,Wholesaler,Barcode Labels 1000pc,Labels,29,37.19,1078.51
+11299,Invoice,2024-06-25,Customer 007,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,103,18.59,1914.77
+10185,Invoice,2024-06-26,Customer 009,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,87,28.93,2516.91
+11052,Invoice,2024-06-27,Customer 031,Supermarket,Price Gun Labels,Labels,108,5.78,624.24
+10129,Invoice,2024-06-27,Customer 015,Independent Store,Colored Paper Roll,Paper Rolls,6,25.63,153.78
+10072,Invoice,2024-06-28,Customer 033,Hypermarket Chain,EAS Label Sheet,Security,187,8.92,1668.04
+10000,Invoice,2024-06-28,Customer 056,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,21.96,856.44
+10616,Invoice,2024-06-28,Customer 044,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,51,29.9,1524.9
+10986,Invoice,2024-06-29,Customer 047,Supermarket,Price Gun Labels,Labels,107,5.71,610.97
+11289,Invoice,2024-06-29,Customer 047,Supermarket,EAS Label Sheet,Security,92,9.66,888.72
+10760,Invoice,2024-06-29,Customer 047,Supermarket,EAS Label Sheet,Security,85,9.45,803.25
+10401,Invoice,2024-06-29,Customer 056,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,104,18.56,1930.24
+10028,Invoice,2024-06-29,Customer 045,Hypermarket Chain,EAS Security Tag,Security,378,3.01,1137.78
+11032,Invoice,2024-06-29,Customer 009,Hypermarket Chain,Barcode Labels 1000pc,Labels,35,40.36,1412.6
+11355,Invoice,2024-06-30,Customer 017,Independent Store,Price Gun Labels,Labels,60,6.16,369.6
+10165,Invoice,2024-06-30,Customer 015,Independent Store,Colored Paper Roll,Paper Rolls,12,24.44,293.28
+11430,Invoice,2024-06-30,Customer 052,Hypermarket Chain,Barcode Labels 1000pc,Labels,31,39.82,1234.42
+11225,Invoice,2024-07-01,Customer 005,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,62,29.23,1812.26
+10887,Invoice,2024-07-01,Customer 026,Independent Store,POS Display Stand,Displays,1,182.8,182.8
+10037,Invoice,2024-07-01,Customer 034,Independent Store,EAS Security Tag,Security,92,3.49,321.08
+10600,Invoice,2024-07-02,Customer 012,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,65,27.2,1768.0
+10319,Invoice,2024-07-02,Customer 018,Hypermarket Chain,POS Display Stand,Displays,15,158.85,2382.75
+10393,Invoice,2024-07-02,Customer 003,Independent Store,Price Gun Labels,Labels,49,5.94,291.06
+10636,Invoice,2024-07-03,Customer 015,Independent Store,POS Display Stand,Displays,1,174.87,174.87
+10951,Invoice,2024-07-03,Customer 004,Supermarket,Price Gun Labels,Labels,125,5.65,706.25
+10916,Invoice,2024-07-03,Customer 027,Supermarket,EAS Label Sheet,Security,89,9.36,833.04
+10114,Invoice,2024-07-03,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,154,8.66,1333.64
+10485,Invoice,2024-07-04,Customer 017,Independent Store,Colored Paper Roll,Paper Rolls,11,25.49,280.39
+10892,Invoice,2024-07-04,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,31,20.68,641.08
+10412,Invoice,2024-07-06,Customer 021,Independent Store,Barcode Labels 1000pc,Labels,4,43.98,175.92
+10738,Invoice,2024-07-07,Customer 002,Wholesaler,EAS Label Sheet,Security,118,8.68,1024.24
+11152,Invoice,2024-07-07,Customer 057,Independent Store,EAS Security Tag,Security,78,3.43,267.54
+10349,Invoice,2024-07-07,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,39,22.37,872.43
+11236,Invoice,2024-07-07,Customer 044,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,38,29.77,1131.26
+10594,Invoice,2024-07-07,Customer 042,Wholesaler,Colored Paper Roll,Paper Rolls,35,21.33,746.55
+10836,Invoice,2024-07-08,Customer 034,Independent Store,EAS Label Sheet,Security,32,9.98,319.36
+11339,Invoice,2024-07-09,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,58,20.06,1163.48
+10347,Invoice,2024-07-09,Customer 002,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,78,18.18,1418.04
+11428,Invoice,2024-07-09,Customer 040,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,23,21.41,492.43
+10880,Invoice,2024-07-11,Customer 058,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,70,27.99,1959.3
+11223,Invoice,2024-07-11,Customer 001,Hypermarket Chain,POS Display Stand,Displays,14,153.66,2151.24
+11193,Invoice,2024-07-11,Customer 030,Supermarket,EAS Label Sheet,Security,107,9.56,1022.92
+10645,Invoice,2024-07-11,Customer 006,Wholesaler,Colored Paper Roll,Paper Rolls,24,21.26,510.24
+11181,Invoice,2024-07-11,Customer 020,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,46,19.87,914.02
+10399,Invoice,2024-07-11,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,36,22.35,804.6
+11386,Invoice,2024-07-12,Customer 031,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,40,29.53,1181.2
+11311,Invoice,2024-07-13,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,55,19.54,1074.7
+10039,Invoice,2024-07-13,Customer 002,Wholesaler,EAS Label Sheet,Security,133,8.46,1125.18
+11047,Invoice,2024-07-13,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,175,8.97,1569.75
+10706,Invoice,2024-07-13,Customer 045,Hypermarket Chain,EAS Label Sheet,Security,149,8.71,1297.79
+10033,Invoice,2024-07-14,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,150,8.91,1336.5
+11197,Invoice,2024-07-15,Customer 040,Independent Store,EAS Label Sheet,Security,39,10.22,398.58
+10024,Invoice,2024-07-15,Customer 057,Independent Store,Colored Paper Roll,Paper Rolls,10,24.63,246.3
+10407,Invoice,2024-07-15,Customer 006,Wholesaler,EAS Security Tag,Security,252,2.98,750.96
+10351,Invoice,2024-07-16,Customer 002,Wholesaler,Barcode Labels 1000pc,Labels,23,37.44,861.12
+11057,Invoice,2024-07-17,Customer 031,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,22,29.42,647.24
+10090,Invoice,2024-07-18,Customer 027,Supermarket,EAS Security Tag,Security,180,3.27,588.6
+10433,Invoice,2024-07-18,Customer 050,Wholesaler,POS Display Stand,Displays,7,152.26,1065.82
+11330,Invoice,2024-07-18,Customer 048,Wholesaler,EAS Security Tag,Security,243,3.06,743.58
+10430,Invoice,2024-07-18,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,17,39.3,668.1
+10278,Invoice,2024-07-18,Customer 037,Wholesaler,EAS Label Sheet,Security,131,8.25,1080.75
+10745,Invoice,2024-07-18,Customer 042,Wholesaler,POS Display Stand,Displays,5,154.1,770.5
+10777,Invoice,2024-07-18,Customer 018,Hypermarket Chain,EAS Label Sheet,Security,160,8.75,1400.0
+10673,Invoice,2024-07-19,Customer 019,Wholesaler,EAS Security Tag,Security,224,2.95,660.8
+11220,Invoice,2024-07-19,Customer 045,Hypermarket Chain,POS Display Stand,Displays,9,156.26,1406.34
+10516,Invoice,2024-07-20,Customer 024,Wholesaler,Price Gun Labels,Labels,140,5.18,725.2
+10538,Invoice,2024-07-21,Customer 005,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,53,20.33,1077.49
+11417,Invoice,2024-07-22,Customer 056,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,80,27.35,2188.0
+11329,Invoice,2024-07-22,Customer 024,Wholesaler,EAS Security Tag,Security,267,2.97,792.99
+10779,Invoice,2024-07-22,Customer 012,Wholesaler,EAS Label Sheet,Security,133,8.3,1103.9
+10121,Invoice,2024-07-23,Customer 034,Independent Store,EAS Label Sheet,Security,37,10.28,380.36
+11310,Invoice,2024-07-24,Customer 035,Wholesaler,Price Gun Labels,Labels,154,4.98,766.92
+10363,Invoice,2024-07-25,Customer 021,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,20,32.82,656.4
+11239,Invoice,2024-07-26,Customer 016,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,75,17.93,1344.75
+11323,Invoice,2024-07-26,Customer 050,Wholesaler,POS Display Stand,Displays,10,155.22,1552.2
+10038,Invoice,2024-07-27,Customer 039,Supermarket,Barcode Labels 1000pc,Labels,21,42.38,889.98
+10466,Invoice,2024-07-27,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,28,20.62,577.36
+10944,Invoice,2024-07-28,Customer 046,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,96,18.33,1759.68
+11258,Invoice,2024-07-29,Customer 059,Independent Store,POS Display Stand,Displays,2,182.06,364.12
+10520,Invoice,2024-07-31,Customer 029,Independent Store,EAS Security Tag,Security,69,3.6,248.4
+11458,Invoice,2024-07-31,Customer 032,Hypermarket Chain,EAS Label Sheet,Security,180,8.94,1609.2
+10118,Invoice,2024-08-01,Customer 016,Wholesaler,EAS Label Sheet,Security,123,8.75,1076.25
+11199,Invoice,2024-08-02,Customer 045,Hypermarket Chain,POS Display Stand,Displays,11,155.75,1713.25
+11333,Invoice,2024-08-02,Customer 016,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,94,18.04,1695.76
+11180,Invoice,2024-08-02,Customer 014,Wholesaler,EAS Security Tag,Security,255,2.9,739.5
+10927,Invoice,2024-08-03,Customer 024,Wholesaler,Price Gun Labels,Labels,184,4.99,918.16
+11031,Invoice,2024-08-04,Customer 016,Wholesaler,Barcode Labels 1000pc,Labels,22,37.12,816.64
+10001,Invoice,2024-08-04,Customer 059,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,14,31.48,440.72
+11207,Invoice,2024-08-04,Customer 007,Hypermarket Chain,EAS Label Sheet,Security,176,8.71,1532.96
+11341,Invoice,2024-08-05,Customer 012,Wholesaler,Barcode Labels 1000pc,Labels,23,37.71,867.33
+10194,Invoice,2024-08-05,Customer 028,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,53,26.57,1408.21
+11184,Invoice,2024-08-06,Customer 022,Supermarket,Colored Paper Roll,Paper Rolls,21,22.86,480.06
+10223,Invoice,2024-08-06,Customer 008,Independent Store,Barcode Labels 1000pc,Labels,11,45.43,499.73
+10506,Invoice,2024-08-06,Customer 033,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,128,18.79,2405.12
+10656,Invoice,2024-08-06,Customer 016,Wholesaler,POS Display Stand,Displays,4,152.34,609.36
+11395,Invoice,2024-08-06,Customer 026,Independent Store,POS Display Stand,Displays,1,177.22,177.22
+11042,Invoice,2024-08-07,Customer 037,Wholesaler,Colored Paper Roll,Paper Rolls,26,21.05,547.3
+10301,Invoice,2024-08-07,Customer 052,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,78,28.93,2256.54
+11478,Invoice,2024-08-07,Customer 016,Wholesaler,EAS Label Sheet,Security,136,8.59,1168.24
+10911,Invoice,2024-08-07,Customer 034,Independent Store,EAS Security Tag,Security,68,3.44,233.92
+11039,Invoice,2024-08-08,Customer 028,Wholesaler,EAS Label Sheet,Security,105,8.4,882.0
+10863,Invoice,2024-08-08,Customer 036,Hypermarket Chain,Price Gun Labels,Labels,237,5.36,1270.32
+10543,Invoice,2024-08-09,Customer 004,Supermarket,EAS Label Sheet,Security,96,9.61,922.56
+10659,Invoice,2024-08-10,Customer 033,Hypermarket Chain,POS Display Stand,Displays,8,161.2,1289.6
+11245,Invoice,2024-08-10,Customer 041,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,83,28.61,2374.63
+10456,Invoice,2024-08-12,Customer 034,Independent Store,EAS Security Tag,Security,63,3.49,219.87
+11298,Invoice,2024-08-12,Customer 038,Wholesaler,Barcode Labels 1000pc,Labels,27,38.42,1037.34
+10321,Invoice,2024-08-13,Customer 031,Supermarket,Colored Paper Roll,Paper Rolls,20,23.06,461.2
+10535,Invoice,2024-08-15,Customer 028,Wholesaler,Colored Paper Roll,Paper Rolls,27,21.04,568.08
+10604,Invoice,2024-08-15,Customer 026,Independent Store,EAS Label Sheet,Security,36,10.12,364.32
+11422,Invoice,2024-08-16,Customer 048,Wholesaler,POS Display Stand,Displays,6,157.13,942.78
+10304,Invoice,2024-08-16,Customer 051,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,86,18.36,1578.96
+10545,Invoice,2024-08-18,Customer 001,Hypermarket Chain,EAS Security Tag,Security,322,3.0,966.0
+10585,Invoice,2024-08-19,Customer 051,Wholesaler,Barcode Labels 1000pc,Labels,25,38.26,956.5
+11384,Invoice,2024-08-19,Customer 014,Wholesaler,EAS Security Tag,Security,255,3.01,767.55
+10475,Invoice,2024-08-19,Customer 057,Independent Store,POS Display Stand,Displays,1,184.18,184.18
+10639,Invoice,2024-08-19,Customer 004,Supermarket,EAS Security Tag,Security,192,3.34,641.28
+10665,Invoice,2024-08-20,Customer 029,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,30,21.6,648.0
+11095,Invoice,2024-08-21,Customer 002,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,75,18.12,1359.0
+10200,Invoice,2024-08-23,Customer 055,Supermarket,POS Display Stand,Displays,7,165.68,1159.76
+10260,Invoice,2024-08-24,Customer 049,Independent Store,Price Gun Labels,Labels,60,6.05,363.0
+10757,Invoice,2024-08-25,Customer 051,Wholesaler,Price Gun Labels,Labels,170,5.18,880.6
+10365,Invoice,2024-08-25,Customer 003,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,23,20.85,479.55
+11157,Invoice,2024-08-25,Customer 002,Wholesaler,Price Gun Labels,Labels,148,5.01,741.48
+10051,Invoice,2024-08-26,Customer 059,Independent Store,EAS Label Sheet,Security,40,9.98,399.2
+11279,Invoice,2024-08-26,Customer 003,Independent Store,Price Gun Labels,Labels,44,6.06,266.64
+11044,Invoice,2024-08-27,Customer 016,Wholesaler,EAS Label Sheet,Security,131,8.27,1083.37
+10088,Invoice,2024-08-27,Customer 027,Supermarket,Price Gun Labels,Labels,117,5.67,663.39
+10463,Invoice,2024-08-27,Customer 024,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,73,27.21,1986.33
+10774,Invoice,2024-08-28,Customer 039,Supermarket,EAS Security Tag,Security,181,3.35,606.35
+11010,Invoice,2024-08-29,Customer 047,Supermarket,Colored Paper Roll,Paper Rolls,27,22.9,618.3
+10649,Invoice,2024-09-01,Customer 006,Wholesaler,EAS Label Sheet,Security,139,8.57,1191.23
+11028,Invoice,2024-09-01,Customer 013,Independent Store,EAS Label Sheet,Security,38,9.98,379.24
+10793,Invoice,2024-09-01,Customer 051,Wholesaler,EAS Security Tag,Security,260,3.03,787.8
+11043,Invoice,2024-09-02,Customer 024,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,77,27.26,2099.02
+10406,Invoice,2024-09-02,Customer 043,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,38,21.06,800.28
+10092,Invoice,2024-09-03,Customer 026,Independent Store,POS Display Stand,Displays,3,179.44,538.32
+11251,Invoice,2024-09-03,Customer 031,Supermarket,Colored Paper Roll,Paper Rolls,24,23.41,561.84
+10274,Invoice,2024-09-03,Customer 039,Supermarket,POS Display Stand,Displays,8,170.28,1362.24
+10565,Invoice,2024-09-04,Customer 003,Independent Store,Price Gun Labels,Labels,65,5.85,380.25
+10606,Invoice,2024-09-04,Customer 023,Hypermarket Chain,POS Display Stand,Displays,4,161.21,644.84
+11148,Invoice,2024-09-05,Customer 006,Wholesaler,POS Display Stand,Displays,6,151.65,909.9
+11402,Invoice,2024-09-05,Customer 058,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,102,27.75,2830.5
+11019,Invoice,2024-09-07,Customer 002,Wholesaler,EAS Label Sheet,Security,146,8.37,1222.02
+11077,Invoice,2024-09-08,Customer 049,Independent Store,EAS Security Tag,Security,77,3.4,261.8
+10735,Invoice,2024-09-08,Customer 012,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,96,17.61,1690.56
+10093,Invoice,2024-09-08,Customer 060,Independent Store,EAS Security Tag,Security,76,3.49,265.24
+10854,Invoice,2024-09-10,Customer 008,Independent Store,Barcode Labels 1000pc,Labels,10,46.05,460.5
+10286,Invoice,2024-09-10,Customer 025,Wholesaler,Price Gun Labels,Labels,155,5.14,796.7
+10419,Invoice,2024-09-10,Customer 055,Supermarket,Price Gun Labels,Labels,150,5.71,856.5
+11264,Invoice,2024-09-10,Customer 023,Hypermarket Chain,POS Display Stand,Displays,14,157.91,2210.74
+10342,Invoice,2024-09-10,Customer 002,Wholesaler,Price Gun Labels,Labels,210,5.24,1100.4
+11100,Invoice,2024-09-12,Customer 027,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,76,20.15,1531.4
+10070,Invoice,2024-09-12,Customer 018,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,107,28.73,3074.11
+10322,Invoice,2024-09-13,Customer 032,Hypermarket Chain,POS Display Stand,Displays,7,154.27,1079.89
+10794,Invoice,2024-09-13,Customer 057,Independent Store,Price Gun Labels,Labels,66,6.0,396.0
+10583,Invoice,2024-09-14,Customer 057,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,23,21.19,487.37
+10230,Invoice,2024-09-14,Customer 010,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,98,28.64,2806.72
+11127,Invoice,2024-09-15,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,44,30.02,1320.88
+10551,Invoice,2024-09-15,Customer 006,Wholesaler,Price Gun Labels,Labels,188,5.03,945.64
+11489,Invoice,2024-09-16,Customer 005,Supermarket,Colored Paper Roll,Paper Rolls,34,24.01,816.34
+11316,Invoice,2024-09-16,Customer 038,Wholesaler,Colored Paper Roll,Paper Rolls,46,20.77,955.42
+10643,Invoice,2024-09-17,Customer 052,Hypermarket Chain,POS Display Stand,Displays,14,161.79,2265.06
+11176,Invoice,2024-09-17,Customer 038,Wholesaler,POS Display Stand,Displays,10,152.3,1523.0
+11050,Invoice,2024-09-18,Customer 006,Wholesaler,EAS Security Tag,Security,301,3.0,903.0
+11456,Invoice,2024-09-18,Customer 056,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,83,28.74,2385.42
+11365,Invoice,2024-09-19,Customer 030,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,50,19.25,962.5
+10444,Invoice,2024-09-19,Customer 049,Independent Store,POS Display Stand,Displays,1,183.63,183.63
+10383,Invoice,2024-09-19,Customer 028,Wholesaler,Colored Paper Roll,Paper Rolls,40,20.66,826.4
+10630,Invoice,2024-09-20,Customer 026,Independent Store,Barcode Labels 1000pc,Labels,5,44.78,223.9
+10249,Invoice,2024-09-20,Customer 056,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,99,28.97,2868.03
+10720,Invoice,2024-09-20,Customer 032,Hypermarket Chain,Colored Paper Roll,Paper Rolls,52,21.37,1111.24
+10338,Invoice,2024-09-20,Customer 057,Independent Store,Price Gun Labels,Labels,71,6.04,428.84
+10789,Invoice,2024-09-21,Customer 001,Hypermarket Chain,Barcode Labels 1000pc,Labels,44,40.08,1763.52
+11353,Invoice,2024-09-21,Customer 014,Wholesaler,Price Gun Labels,Labels,204,5.22,1064.88
+10126,Invoice,2024-09-22,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,73,26.93,1965.89
+11249,Invoice,2024-09-23,Customer 035,Wholesaler,POS Display Stand,Displays,9,153.32,1379.88
+11154,Invoice,2024-09-23,Customer 052,Hypermarket Chain,Colored Paper Roll,Paper Rolls,44,21.91,964.04
+11018,Invoice,2024-09-23,Customer 051,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,89,18.19,1618.91
+11269,Invoice,2024-09-24,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,21,32.63,685.23
+10150,Invoice,2024-09-24,Customer 042,Wholesaler,Barcode Labels 1000pc,Labels,21,38.81,815.01
+10771,Invoice,2024-09-24,Customer 025,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,63,28.0,1764.0
+10620,Invoice,2024-09-27,Customer 035,Wholesaler,Price Gun Labels,Labels,225,5.03,1131.75
+10392,Invoice,2024-09-27,Customer 032,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,134,18.88,2529.92
+10415,Invoice,2024-09-29,Customer 049,Independent Store,Colored Paper Roll,Paper Rolls,18,25.71,462.78
+11479,Invoice,2024-09-30,Customer 043,Independent Store,Price Gun Labels,Labels,57,5.93,338.01
+10188,Invoice,2024-10-01,Customer 043,Independent Store,POS Display Stand,Displays,4,179.89,719.56
+10030,Invoice,2024-10-01,Customer 044,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,69,20.3,1400.7
+11017,Invoice,2024-10-02,Customer 035,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,63,28.01,1764.63
+11002,Invoice,2024-10-02,Customer 010,Hypermarket Chain,Barcode Labels 1000pc,Labels,42,38.5,1617.0
+10501,Invoice,2024-10-03,Customer 028,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,106,17.95,1902.7
+10558,Invoice,2024-10-04,Customer 037,Wholesaler,Colored Paper Roll,Paper Rolls,34,20.66,702.44
+10148,Invoice,2024-10-04,Customer 039,Supermarket,Price Gun Labels,Labels,148,5.72,846.56
+10856,Invoice,2024-10-04,Customer 054,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,57,29.4,1675.8
+10590,Invoice,2024-10-04,Customer 053,Supermarket,Price Gun Labels,Labels,160,5.66,905.6
+10968,Invoice,2024-10-04,Customer 018,Hypermarket Chain,Barcode Labels 1000pc,Labels,38,38.77,1473.26
+11108,Invoice,2024-10-05,Customer 006,Wholesaler,Colored Paper Roll,Paper Rolls,34,21.83,742.22
+11454,Invoice,2024-10-05,Customer 052,Hypermarket Chain,Price Gun Labels,Labels,285,5.32,1516.2
+10593,Invoice,2024-10-06,Customer 020,Supermarket,Colored Paper Roll,Paper Rolls,35,23.75,831.25
+10701,Invoice,2024-10-06,Customer 048,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,73,27.07,1976.11
+10574,Invoice,2024-10-07,Customer 034,Independent Store,Barcode Labels 1000pc,Labels,11,43.96,483.56
+10963,Invoice,2024-10-07,Customer 055,Supermarket,Barcode Labels 1000pc,Labels,20,42.35,847.0
+10934,Invoice,2024-10-08,Customer 029,Independent Store,EAS Security Tag,Security,94,3.57,335.58
+11015,Invoice,2024-10-08,Customer 033,Hypermarket Chain,EAS Security Tag,Security,394,3.05,1201.7
+10996,Invoice,2024-10-09,Customer 036,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,119,28.92,3441.48
+10918,Invoice,2024-10-09,Customer 053,Supermarket,Barcode Labels 1000pc,Labels,12,43.24,518.88
+11169,Invoice,2024-10-10,Customer 043,Independent Store,Barcode Labels 1000pc,Labels,8,44.88,359.04
+10047,Invoice,2024-10-11,Customer 053,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,49,29.93,1466.57
+10608,Invoice,2024-10-11,Customer 021,Independent Store,Price Gun Labels,Labels,76,5.94,451.44
+10385,Invoice,2024-10-11,Customer 021,Independent Store,Price Gun Labels,Labels,75,5.94,445.5
+10138,Invoice,2024-10-12,Customer 008,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,17,32.37,550.29
+10414,Invoice,2024-10-14,Customer 029,Independent Store,EAS Security Tag,Security,89,3.46,307.94
+10179,Invoice,2024-10-15,Customer 040,Independent Store,EAS Label Sheet,Security,53,10.24,542.72
+10575,Invoice,2024-10-15,Customer 018,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,132,18.32,2418.24
+10378,Invoice,2024-10-16,Customer 016,Wholesaler,Colored Paper Roll,Paper Rolls,35,21.53,753.55
+10264,Invoice,2024-10-16,Customer 014,Wholesaler,Price Gun Labels,Labels,186,5.04,937.44
+11259,Invoice,2024-10-18,Customer 040,Independent Store,Price Gun Labels,Labels,59,5.9,348.1
+10381,Invoice,2024-10-18,Customer 053,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,89,19.52,1737.28
+11007,Invoice,2024-10-18,Customer 050,Wholesaler,Barcode Labels 1000pc,Labels,32,39.18,1253.76
+10003,Invoice,2024-10-18,Customer 027,Supermarket,Colored Paper Roll,Paper Rolls,30,23.08,692.4
+10360,Invoice,2024-10-19,Customer 003,Independent Store,EAS Security Tag,Security,83,3.55,294.65
+11228,Invoice,2024-10-19,Customer 060,Independent Store,Barcode Labels 1000pc,Labels,5,45.64,228.2
+10591,Invoice,2024-10-20,Customer 056,Hypermarket Chain,POS Display Stand,Displays,8,158.99,1271.92
+10050,Invoice,2024-10-21,Customer 049,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,26,31.3,813.8
+10937,Invoice,2024-10-21,Customer 013,Independent Store,Barcode Labels 1000pc,Labels,8,46.29,370.32
+11113,Invoice,2024-10-21,Customer 039,Supermarket,Colored Paper Roll,Paper Rolls,26,23.58,613.08
+10766,Invoice,2024-10-21,Customer 049,Independent Store,Barcode Labels 1000pc,Labels,8,46.02,368.16
+10483,Invoice,2024-10-22,Customer 015,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,27,31.09,839.43
+10326,Invoice,2024-10-22,Customer 036,Hypermarket Chain,Colored Paper Roll,Paper Rolls,43,22.21,955.03
+11216,Invoice,2024-10-23,Customer 002,Wholesaler,POS Display Stand,Displays,8,154.97,1239.76
+11322,Invoice,2024-10-24,Customer 038,Wholesaler,POS Display Stand,Displays,14,151.37,2119.18
+10747,Invoice,2024-10-24,Customer 048,Wholesaler,EAS Label Sheet,Security,156,8.35,1302.6
+11403,Invoice,2024-10-25,Customer 037,Wholesaler,POS Display Stand,Displays,10,157.08,1570.8
+10997,Invoice,2024-10-26,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,214,8.74,1870.36
+10714,Invoice,2024-10-26,Customer 031,Supermarket,Price Gun Labels,Labels,152,5.64,857.28
+10842,Invoice,2024-10-26,Customer 048,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,71,27.59,1958.89
+10978,Invoice,2024-10-27,Customer 028,Wholesaler,EAS Label Sheet,Security,154,8.55,1316.7
+10725,Invoice,2024-10-30,Customer 030,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,41,29.32,1202.12
+10043,Invoice,2024-10-31,Customer 009,Hypermarket Chain,POS Display Stand,Displays,7,155.11,1085.77
+10530,Invoice,2024-10-31,Customer 011,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,37,31.13,1151.81
+10373,Invoice,2024-11-01,Customer 017,Independent Store,EAS Security Tag,Security,104,3.48,361.92
+10168,Invoice,2024-11-01,Customer 010,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,160,18.37,2939.2
+11477,Invoice,2024-11-02,Customer 021,Independent Store,Price Gun Labels,Labels,77,6.05,465.85
+11462,Invoice,2024-11-02,Customer 003,Independent Store,EAS Security Tag,Security,114,3.53,402.42
+11110,Invoice,2024-11-02,Customer 038,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,112,17.85,1999.2
+10806,Invoice,2024-11-02,Customer 042,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,80,27.76,2220.8
+10277,Invoice,2024-11-04,Customer 012,Wholesaler,POS Display Stand,Displays,9,155.53,1399.77
+10791,Invoice,2024-11-04,Customer 015,Independent Store,EAS Label Sheet,Security,50,9.8,490.0
+10953,Invoice,2024-11-04,Customer 038,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,84,28.01,2352.84
+10674,Invoice,2024-11-05,Customer 017,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,37,21.41,792.17
+10190,Invoice,2024-11-06,Customer 058,Hypermarket Chain,Colored Paper Roll,Paper Rolls,65,21.97,1428.05
+10853,Invoice,2024-11-07,Customer 041,Hypermarket Chain,EAS Label Sheet,Security,238,8.99,2139.62
+10091,Invoice,2024-11-07,Customer 019,Wholesaler,Price Gun Labels,Labels,230,5.0,1150.0
+11282,Invoice,2024-11-07,Customer 055,Supermarket,EAS Security Tag,Security,268,3.35,897.8
+10509,Invoice,2024-11-08,Customer 001,Hypermarket Chain,EAS Label Sheet,Security,226,8.84,1997.84
+11305,Invoice,2024-11-08,Customer 057,Independent Store,Colored Paper Roll,Paper Rolls,14,24.29,340.06
+10932,Invoice,2024-11-09,Customer 018,Hypermarket Chain,Price Gun Labels,Labels,308,5.38,1657.04
+11405,Invoice,2024-11-09,Customer 026,Independent Store,Price Gun Labels,Labels,86,6.12,526.32
+10370,Invoice,2024-11-10,Customer 005,Supermarket,EAS Security Tag,Security,225,3.2,720.0
+10896,Invoice,2024-11-10,Customer 045,Hypermarket Chain,Colored Paper Roll,Paper Rolls,58,21.71,1259.18
+11121,Invoice,2024-11-11,Customer 046,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,84,27.82,2336.88
+11241,Invoice,2024-11-11,Customer 017,Independent Store,POS Display Stand,Displays,5,182.05,910.25
+10196,Invoice,2024-11-12,Customer 053,Supermarket,Colored Paper Roll,Paper Rolls,21,23.91,502.11
+10828,Invoice,2024-11-12,Customer 055,Supermarket,Colored Paper Roll,Paper Rolls,31,23.51,728.81
+11293,Invoice,2024-11-13,Customer 060,Independent Store,Barcode Labels 1000pc,Labels,12,44.01,528.12
+10741,Invoice,2024-11-13,Customer 043,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,36,32.95,1186.2
+10999,Invoice,2024-11-14,Customer 039,Supermarket,POS Display Stand,Displays,6,170.31,1021.86
+10229,Invoice,2024-11-14,Customer 056,Hypermarket Chain,Price Gun Labels,Labels,315,5.36,1688.4
+10511,Invoice,2024-11-14,Customer 029,Independent Store,EAS Label Sheet,Security,62,10.13,628.06
+10746,Invoice,2024-11-14,Customer 027,Supermarket,Barcode Labels 1000pc,Labels,31,43.12,1336.72
+10231,Invoice,2024-11-15,Customer 030,Supermarket,Colored Paper Roll,Paper Rolls,39,23.59,920.01
+10570,Invoice,2024-11-15,Customer 049,Independent Store,EAS Label Sheet,Security,57,9.74,555.18
+10849,Invoice,2024-11-15,Customer 038,Wholesaler,Barcode Labels 1000pc,Labels,37,37.78,1397.86
+10773,Invoice,2024-11-16,Customer 055,Supermarket,EAS Security Tag,Security,257,3.24,832.68
+10011,Invoice,2024-11-16,Customer 044,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,67,29.87,2001.29
+10183,Invoice,2024-11-17,Customer 002,Wholesaler,Barcode Labels 1000pc,Labels,30,37.4,1122.0
+10611,Invoice,2024-11-17,Customer 021,Independent Store,EAS Security Tag,Security,128,3.5,448.0
+10650,Invoice,2024-11-18,Customer 040,Independent Store,Colored Paper Roll,Paper Rolls,17,25.31,430.27
+10350,Invoice,2024-11-19,Customer 051,Wholesaler,Colored Paper Roll,Paper Rolls,45,20.98,944.1
+10568,Invoice,2024-11-19,Customer 009,Hypermarket Chain,EAS Security Tag,Security,482,3.0,1446.0
+10159,Invoice,2024-11-19,Customer 046,Wholesaler,Colored Paper Roll,Paper Rolls,44,21.69,954.36
+11140,Invoice,2024-11-20,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,33,23.9,788.7
+10429,Invoice,2024-11-21,Customer 023,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,150,18.35,2752.5
+10317,Invoice,2024-11-21,Customer 025,Wholesaler,EAS Label Sheet,Security,182,8.75,1592.5
+10254,Invoice,2024-11-22,Customer 038,Wholesaler,Barcode Labels 1000pc,Labels,39,37.52,1463.28
+11433,Invoice,2024-11-22,Customer 055,Supermarket,POS Display Stand,Displays,3,170.96,512.88
+10354,Invoice,2024-11-22,Customer 044,Supermarket,POS Display Stand,Displays,7,172.85,1209.95
+10987,Invoice,2024-11-24,Customer 026,Independent Store,Colored Paper Roll,Paper Rolls,19,25.5,484.5
+10405,Invoice,2024-11-24,Customer 005,Supermarket,Colored Paper Roll,Paper Rolls,35,24.01,840.35
+11326,Invoice,2024-11-24,Customer 048,Wholesaler,EAS Label Sheet,Security,167,8.71,1454.57
+10974,Invoice,2024-11-25,Customer 027,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,57,30.29,1726.53
+11391,Invoice,2024-11-27,Customer 043,Independent Store,POS Display Stand,Displays,5,184.13,920.65
+11350,Invoice,2024-11-27,Customer 041,Hypermarket Chain,Colored Paper Roll,Paper Rolls,57,22.49,1281.93
+10532,Invoice,2024-11-27,Customer 057,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,29,31.68,918.72
+10166,Invoice,2024-11-27,Customer 011,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,50,21.07,1053.5
+10684,Invoice,2024-11-28,Customer 038,Wholesaler,EAS Label Sheet,Security,172,8.28,1424.16
+10438,Invoice,2024-12-01,Customer 003,Independent Store,POS Display Stand,Displays,2,180.11,360.22
+10167,Invoice,2024-12-02,Customer 029,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,25,31.27,781.75
+11470,Invoice,2024-12-02,Customer 018,Hypermarket Chain,EAS Label Sheet,Security,255,8.62,2198.1
+10057,Invoice,2024-12-02,Customer 044,Supermarket,POS Display Stand,Displays,9,169.86,1528.74
+10736,Invoice,2024-12-02,Customer 035,Wholesaler,Price Gun Labels,Labels,236,5.16,1217.76
+10871,Invoice,2024-12-02,Customer 022,Supermarket,EAS Security Tag,Security,262,3.23,846.26
+10985,Invoice,2024-12-03,Customer 054,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,81,29.42,2383.02
+11312,Invoice,2024-12-03,Customer 044,Supermarket,EAS Label Sheet,Security,147,9.27,1362.69
+11321,Invoice,2024-12-05,Customer 051,Wholesaler,EAS Security Tag,Security,376,2.95,1109.2
+10113,Invoice,2024-12-05,Customer 005,Supermarket,Price Gun Labels,Labels,173,5.8,1003.4
+10626,Invoice,2024-12-06,Customer 046,Wholesaler,EAS Label Sheet,Security,181,8.28,1498.68
+11472,Invoice,2024-12-08,Customer 045,Hypermarket Chain,EAS Security Tag,Security,476,3.14,1494.64
+11196,Invoice,2024-12-09,Customer 002,Wholesaler,Colored Paper Roll,Paper Rolls,59,20.66,1218.94
+10336,Invoice,2024-12-09,Customer 056,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,122,27.69,3378.18
+10603,Invoice,2024-12-10,Customer 046,Wholesaler,EAS Label Sheet,Security,194,8.5,1649.0
+10081,Invoice,2024-12-11,Customer 019,Wholesaler,EAS Security Tag,Security,364,2.99,1088.36
+10967,Invoice,2024-12-11,Customer 018,Hypermarket Chain,Thermal Paper Roll 57mm,Paper Rolls,162,18.66,3022.92
+10768,Invoice,2024-12-12,Customer 035,Wholesaler,EAS Label Sheet,Security,191,8.42,1608.22
+11476,Invoice,2024-12-13,Customer 059,Independent Store,Barcode Labels 1000pc,Labels,12,45.14,541.68
+10889,Invoice,2024-12-13,Customer 022,Supermarket,Barcode Labels 1000pc,Labels,28,41.09,1150.52
+10417,Invoice,2024-12-14,Customer 033,Hypermarket Chain,EAS Label Sheet,Security,231,8.94,2065.14
+10198,Invoice,2024-12-14,Customer 008,Independent Store,Colored Paper Roll,Paper Rolls,14,24.33,340.62
+11217,Invoice,2024-12-14,Customer 034,Independent Store,Price Gun Labels,Labels,91,6.17,561.47
+10730,Invoice,2024-12-14,Customer 012,Wholesaler,Colored Paper Roll,Paper Rolls,39,21.04,820.56
+10561,Invoice,2024-12-16,Customer 029,Independent Store,Barcode Labels 1000pc,Labels,19,46.24,878.56
+11396,Invoice,2024-12-16,Customer 032,Hypermarket Chain,Price Gun Labels,Labels,319,5.15,1642.85
+10076,Invoice,2024-12-17,Customer 023,Hypermarket Chain,EAS Label Sheet,Security,266,8.84,2351.44
+10815,Invoice,2024-12-17,Customer 029,Independent Store,EAS Security Tag,Security,112,3.42,383.04
+11394,Invoice,2024-12-17,Customer 016,Wholesaler,Thermal Paper Roll 57mm,Paper Rolls,124,17.8,2207.2
+10496,Invoice,2024-12-18,Customer 054,Supermarket,EAS Label Sheet,Security,123,9.35,1150.05
+10553,Invoice,2024-12-18,Customer 017,Independent Store,Price Gun Labels,Labels,70,5.99,419.3
+11418,Invoice,2024-12-18,Customer 010,Hypermarket Chain,Barcode Labels 1000pc,Labels,52,39.29,2043.08
+10102,Invoice,2024-12-18,Customer 043,Independent Store,Barcode Labels 1000pc,Labels,11,46.09,506.99
+10960,Invoice,2024-12-18,Customer 013,Independent Store,EAS Label Sheet,Security,51,10.04,512.04
+10972,Invoice,2024-12-19,Customer 007,Hypermarket Chain,EAS Label Sheet,Security,271,8.9,2411.9
+10147,Invoice,2024-12-19,Customer 041,Hypermarket Chain,POS Display Stand,Displays,9,160.62,1445.58
+11103,Invoice,2024-12-20,Customer 032,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,122,27.5,3355.0
+11437,Invoice,2024-12-22,Customer 023,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,127,28.79,3656.33
+10294,Invoice,2024-12-22,Customer 005,Supermarket,Thermal Paper Roll 80mm,Paper Rolls,65,29.69,1929.85
+10177,Invoice,2024-12-23,Customer 011,Independent Store,EAS Security Tag,Security,133,3.6,478.8
+10408,Invoice,2024-12-24,Customer 054,Supermarket,EAS Security Tag,Security,287,3.29,944.23
+10786,Invoice,2024-12-24,Customer 025,Wholesaler,Price Gun Labels,Labels,240,5.25,1260.0
+10208,Invoice,2024-12-24,Customer 042,Wholesaler,Barcode Labels 1000pc,Labels,40,38.0,1520.0
+10469,Invoice,2024-12-24,Customer 011,Independent Store,Thermal Paper Roll 57mm,Paper Rolls,46,21.33,981.18
+10471,Invoice,2024-12-24,Customer 047,Supermarket,Thermal Paper Roll 57mm,Paper Rolls,81,20.14,1631.34
+10721,Invoice,2024-12-24,Customer 024,Wholesaler,EAS Security Tag,Security,372,3.06,1138.32
+10790,Invoice,2024-12-24,Customer 039,Supermarket,POS Display Stand,Displays,5,169.75,848.75
+10688,Invoice,2024-12-25,Customer 004,Supermarket,EAS Security Tag,Security,241,3.24,780.84
+10922,Invoice,2024-12-25,Customer 017,Independent Store,Price Gun Labels,Labels,72,6.02,433.44
+10464,Invoice,2024-12-25,Customer 032,Hypermarket Chain,EAS Security Tag,Security,508,3.14,1595.12
+11135,Invoice,2024-12-25,Customer 015,Independent Store,Barcode Labels 1000pc,Labels,17,45.43,772.31
+10025,Invoice,2024-12-25,Customer 007,Hypermarket Chain,POS Display Stand,Displays,8,157.78,1262.24
+10007,Invoice,2024-12-26,Customer 002,Wholesaler,Barcode Labels 1000pc,Labels,32,37.75,1208.0
+10283,Invoice,2024-12-26,Customer 042,Wholesaler,Price Gun Labels,Labels,259,5.09,1318.31
+10640,Invoice,2024-12-26,Customer 058,Hypermarket Chain,EAS Label Sheet,Security,271,8.92,2417.32
+10362,Invoice,2024-12-26,Customer 042,Wholesaler,EAS Security Tag,Security,348,2.98,1037.04
+10026,Invoice,2024-12-26,Customer 059,Independent Store,Thermal Paper Roll 80mm,Paper Rolls,37,31.65,1171.05
+10240,Invoice,2024-12-27,Customer 023,Hypermarket Chain,EAS Security Tag,Security,491,3.0,1473.0
+10783,Invoice,2024-12-27,Customer 034,Independent Store,EAS Label Sheet,Security,65,10.09,655.85
+10041,Invoice,2024-12-28,Customer 026,Independent Store,Price Gun Labels,Labels,88,5.84,513.92
+10133,Invoice,2024-12-28,Customer 052,Hypermarket Chain,Barcode Labels 1000pc,Labels,45,39.49,1777.05
+11004,Invoice,2024-12-28,Customer 023,Hypermarket Chain,Barcode Labels 1000pc,Labels,50,38.99,1949.5
+11097,Invoice,2024-12-29,Customer 047,Supermarket,Barcode Labels 1000pc,Labels,28,43.49,1217.72
+10995,Invoice,2024-12-29,Customer 054,Supermarket,Colored Paper Roll,Paper Rolls,43,23.18,996.74
+11471,Invoice,2024-12-31,Customer 024,Wholesaler,EAS Label Sheet,Security,165,8.43,1390.95
+11288,Invoice,2024-12-31,Customer 037,Wholesaler,Thermal Paper Roll 80mm,Paper Rolls,93,26.91,2502.63
+11144,Invoice,2024-12-31,Customer 009,Hypermarket Chain,Thermal Paper Roll 80mm,Paper Rolls,107,28.99,3101.93
+11248,Invoice,2024-12-31,Customer 002,Wholesaler,Barcode Labels 1000pc,Labels,43,39.07,1680.01
