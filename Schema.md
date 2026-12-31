@@ -3,7 +3,8 @@
   _id,
   name,
   email,
-  password_hash,
+  password,   // salted PBKDF2 hash
+  role,       // "user" or "admin"
   created_at
 }
 

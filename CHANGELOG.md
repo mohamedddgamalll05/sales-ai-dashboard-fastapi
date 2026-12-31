@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Security
+- Every route except `/`, `/health`, `/signup` and `/login` now needs a login. Loading data, training, usage statistics and the index and query-plan routes need an admin. Routes that are not listed are admin-only.
+- Added an admin role, given only with `make_admin.py`.
+- Removed the default `SECRET_KEY`. It was published in this repository, so it could be used to forge logins on a server that had not set its own.
+- The sign-up page no longer writes the password to the browser console.
+
+### Fixed
+- `/explain/query` failed on every call and returned a stack trace. It now returns the plan steps and the index used.
+
 ## 2.0.0 — Portfolio release (AI-assisted refactor, reviewed by the author)
 
 ### Security
