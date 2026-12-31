@@ -5,8 +5,9 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 from typing import Optional
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, EmailStr, Field
 
 from aggregations import (
@@ -16,9 +17,9 @@ from aggregations import (
 )
 from analytics import get_dashboard_data
 from auth import create_token, get_user_by_id, login_user, signup_user, verify_token
-from config import CORS_ORIGINS
-from database import client, dataset_col, models_col
-from indexes import create_indexes
+from config import CORS_ORIGINS, MONGODB_URI
+from database import client, dataset_col, models_col, predictions_col, users_col
+from indexes import create_indexes, plan_stages
 from ml import log_prediction, make_prediction, model_metadata
 from transactions import delete_user_and_predictions
 
@@ -33,13 +34,46 @@ async def lifespan(app: FastAPI):
         client.admin.command("ping")
         create_indexes()
         log.info("MongoDB reachable; indexes ensured")
+        if MONGODB_URI.startswith("mongomock://"):  # the in-memory demo starts empty and has no admin to fill it
+            await _run(_train_model_sync)
     except Exception as exc:  # app still starts so /health can report the problem
         log.warning("MongoDB not reachable at startup: %s", exc)
     yield
     executor.shutdown(wait=False)
 
 
-app = FastAPI(title="Sales AI Dashboard API", version="2.0.0", lifespan=lifespan)
+# ---------------- ACCESS RULES ----------------
+# Checked before every route. A route that is in neither list is for admins only.
+PUBLIC_ROUTES = {"/", "/health", "/signup", "/login"}
+USER_ROUTES = {
+    "/dashboard", "/profile", "/account", "/model", "/predict",
+    "/aggregations/total-sales", "/aggregations/average-quantity", "/aggregations/median-amount",
+    "/aggregations/top-items", "/aggregations/category-frequencies", "/aggregations/distribution-stats",
+}
+bearer = HTTPBearer(auto_error=False, description="The token returned by POST /login")
+
+
+def check_access(request: Request, credentials: Optional[HTTPAuthorizationCredentials] = Depends(bearer)):
+    path = request.scope["route"].path
+    if path in PUBLIC_ROUTES:
+        return
+    if not credentials:
+        raise HTTPException(status_code=401, detail="Missing bearer token")
+    user_id = verify_token(credentials.credentials)
+    user = get_user_by_id(user_id) if user_id else None
+    if not user:
+        raise HTTPException(status_code=401, detail="Invalid or expired token")
+    if path not in USER_ROUTES and user["role"] != "admin":
+        raise HTTPException(status_code=403, detail="Only an admin can do this")
+    request.state.user = user
+
+
+def current_user(request: Request) -> dict:
+    return request.state.user
+
+
+app = FastAPI(title="Sales AI Dashboard API", version="2.0.0", lifespan=lifespan,
+              dependencies=[Depends(check_access)])
 app.add_middleware(CORSMiddleware, allow_origins=CORS_ORIGINS, allow_methods=["GET", "POST", "DELETE"],
                    allow_headers=["Authorization", "Content-Type"])
 
@@ -60,17 +94,6 @@ class PredictionInput(BaseModel):
     item: str = Field(min_length=1, max_length=100)
     customer_segment: str = Field(min_length=1, max_length=60)
     month: int = Field(ge=1, le=12)
-
-
-# ---------------- AUTH DEPENDENCY ----------------
-def current_user(authorization: Optional[str] = Header(default=None)) -> dict:
-    if not authorization or not authorization.lower().startswith("bearer "):
-        raise HTTPException(status_code=401, detail="Missing bearer token")
-    user_id = verify_token(authorization.split(" ", 1)[1])
-    user = get_user_by_id(user_id) if user_id else None
-    if not user:
-        raise HTTPException(status_code=401, detail="Invalid or expired token")
-    return user
 
 
 async def _run(fn, *args):
@@ -288,6 +311,8 @@ def explain_query(
     - query_field: Field to query on
     - query_value: Value to search for
     """
+    if MONGODB_URI.startswith("mongomock://"):
+        raise HTTPException(status_code=501, detail="Query plans need a real MongoDB server")
     try:
         # Select collection
         if collection == "users":
@@ -302,28 +327,25 @@ def explain_query(
         # Build query
         query = {query_field: query_value}
         
-        # Get explain results
-        explain_result = col.find(query).explain("executionStats")
-        
-        # Extract key metrics
-        execution_stats = explain_result.get("executionStats", {})
-        execution_stages = execution_stats.get("executionStages", {})
-        
+        # Cursor.explain() has no way to ask for execution stats, so run the command itself
+        plan = col.database.command("explain", {"find": col.name, "filter": query}, verbosity="executionStats")
+        stats = plan["executionStats"]
+        stages = plan_stages(stats["executionStages"])
+
         result = {
             "collection": collection,
             "query": query,
-            "execution_time_ms": execution_stats.get("executionTimeMillis", 0),
-            "total_docs_examined": execution_stats.get("totalDocsExamined", 0),
-            "total_docs_returned": execution_stats.get("nReturned", 0),
-            "stage": execution_stages.get("stage", "UNKNOWN"),
-            "index_used": execution_stages.get("indexName", "COLLSCAN (No index)"),
-            "full_explain": explain_result
+            "execution_time_ms": stats["executionTimeMillis"],
+            "total_docs_examined": stats["totalDocsExamined"],
+            "total_docs_returned": stats["nReturned"],
+            "stages": [stage["stage"] for stage in stages],
+            "index_used": next((stage["indexName"] for stage in stages if "indexName" in stage), None),
         }
-        
+
         return {"success": True, "data": result}
-    except Exception as e:
-        import traceback
-        return {"success": False, "error": str(e), "traceback": traceback.format_exc()}
+    except Exception:
+        log.exception("explain failed")
+        raise HTTPException(status_code=500, detail="Query plan unavailable")
 
 
 # Make ml/ importable for the training endpoints

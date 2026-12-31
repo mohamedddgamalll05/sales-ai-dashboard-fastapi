@@ -65,7 +65,7 @@ def verify_token(token: str):
 
 def _public(user: dict) -> dict:
     return {"id": str(user["_id"]), "name": user["name"], "email": user["email"],
-            "created_at": user.get("created_at")}
+            "role": user.get("role", "user"), "created_at": user.get("created_at")}
 
 
 def signup_user(name: str, email: str, password: str) -> bool:
@@ -73,8 +73,14 @@ def signup_user(name: str, email: str, password: str) -> bool:
     if users_col.find_one({"email": email}):
         return False
     users_col.insert_one({"name": name.strip(), "email": email, "password": hash_password(password),
-                          "created_at": datetime.now(timezone.utc)})
+                          "role": "user", "created_at": datetime.now(timezone.utc)})
     return True
+
+
+def make_admin(email: str) -> bool:
+    """Used by make_admin.py. There is deliberately no API route for this."""
+    result = users_col.update_one({"email": email.strip().lower()}, {"$set": {"role": "admin"}})
+    return result.matched_count == 1
 
 
 def login_user(email: str, password: str):

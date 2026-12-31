@@ -5,6 +5,13 @@ function authHeaders(extra = {}) {
   return token ? { ...extra, Authorization: `Bearer ${token}` } : extra;
 }
 
+// The token expired or is missing: forget the old login and ask for a new one
+function goToLogin() {
+  localStorage.removeItem("user");
+  localStorage.removeItem("token");
+  window.location.replace("login.html");
+}
+
 function escapeHtml(value) {
   const div = document.createElement("div");
   div.textContent = value == null ? "" : String(value);
@@ -67,7 +74,6 @@ async function handleSignupSubmit(event) {
 
   try {
     console.log("📝 Sending signup request to:", `${API}/signup`);
-    console.log("📝 Payload:", payload);
     
     const res = await fetch(`${API}/signup`, {
       method: "POST",
@@ -180,9 +186,7 @@ async function loadDashboard() {
     
     const res = await fetch(`${API}/dashboard`, {
       method: 'GET',
-      headers: {
-        'Content-Type': 'application/json',
-      },
+      headers: authHeaders(),
     }).catch(err => {
       console.error("[Dashboard] Network error:", err);
       throw new Error(`Cannot connect to backend at ${API}. Make sure FastAPI is running on port 8000.`);
@@ -190,6 +194,7 @@ async function loadDashboard() {
     
     console.log(`[Dashboard] Response status: ${res.status}`);
     
+    if (res.status === 401) return goToLogin();
     if (!res.ok) {
       const errorText = await res.text();
       console.error("[Dashboard] HTTP error:", res.status, errorText);
@@ -373,7 +378,7 @@ async function loadDashboard() {
         
         try {
           // Load dataset
-          const res = await fetch(`${API}/load-dataset`, { method: 'POST' });
+          const res = await fetch(`${API}/load-dataset`, { method: 'POST', headers: authHeaders() });
           const result = await res.json();
           
           if (result.success) {
@@ -383,7 +388,7 @@ async function loadDashboard() {
               window.location.replace(window.location.href.split('?')[0]); // Reload without query params
             }, 2000);
           } else {
-            statusDiv.innerHTML = `<span style="color: red;">❌ Error: ${result.error}</span><br><small>Check backend terminal for details</small>`;
+            statusDiv.innerHTML = `<span style="color: red;">❌ Error: ${result.detail || result.error}</span><br><small>Check backend terminal for details</small>`;
             loadBtn.disabled = false;
             loadBtn.textContent = "🔄 Load Dataset Now";
           }
@@ -506,6 +511,7 @@ async function loadProfile() {
 
   try {
     const res = await fetch(`${API}/profile`, { headers: authHeaders() });
+    if (res.status === 401) return goToLogin();
     const data = await res.json();
 
     if (!data.success) {
@@ -568,7 +574,8 @@ async function loadPredictOptions() {
   const segSel = document.getElementById("segmentSelect");
   if (!itemSel || !segSel) return;
   try {
-    const res = await fetch(`${API}/model`);
+    const res = await fetch(`${API}/model`, { headers: authHeaders() });
+    if (res.status === 401) return goToLogin();
     if (!res.ok) throw new Error("No trained model yet");
     const meta = await res.json();
     for (const [sel, values] of [[itemSel, meta.items], [segSel, meta.segments]]) {
@@ -584,7 +591,7 @@ async function loadPredictOptions() {
     }
   } catch (e) {
     const info = document.getElementById("modelInfo");
-    if (info) info.textContent = "Model not available - run POST /train-model first.";
+    if (info) info.textContent = "Model not available - an admin needs to train it first.";
   }
 }
 
@@ -606,6 +613,7 @@ async function handlePredictSubmit(event) {
         month: parseInt(formData.get("month"), 10),
       }),
     });
+    if (res.status === 401) return goToLogin();
     const data = await res.json();
     if (!res.ok) {
       resultDiv.textContent = `Prediction failed: ${data.detail || res.status}`;

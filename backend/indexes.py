@@ -50,3 +50,9 @@ def get_index_info():
     }
     return indexes
 
+def plan_stages(stage: dict) -> list:
+    """
+    List every step of a query plan. The index is named in an inner step, not in the first one.
+    """
+    inner = stage.get("inputStages") or ([stage["inputStage"]] if "inputStage" in stage else [])
+    return [stage] + [step for child in inner for step in plan_stages(child)]

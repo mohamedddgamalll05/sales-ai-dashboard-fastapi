@@ -11,7 +11,7 @@ Built as the final project for a university Database Systems course (AASTMT, Dat
 | API design | FastAPI with Pydantic validation, proper HTTP status codes, OpenAPI docs at `/docs` |
 | Data modelling | MongoDB collections for users, dataset, models and predictions ([Schema.md](Schema.md)) |
 | Database engineering | Aggregation pipelines (totals, medians, top-N, distributions), secondary indexes, `explain()` plans, multi-document transactions |
-| Security | Salted PBKDF2 password hashing, HMAC-signed expiring tokens, per-user authorisation, restricted CORS, secrets only from environment variables |
+| Security | Salted PBKDF2 password hashing, HMAC-signed expiring tokens, per-user authorisation, admin-only training routes (closed by default), restricted CORS, secrets only from environment variables |
 | ML lifecycle | Chronological train/test split, baseline comparison, metrics stored with each model version, model served from MongoDB |
 | Testing | pytest suite against an in-memory MongoDB (`mongomock`), with no external services |
 
@@ -68,20 +68,37 @@ cd backend && uvicorn main:app --reload
 
 Open `frontend/login.html` with a static server (e.g. VS Code Live Server on port 5500), create an account and log in.
 
-With `mongomock://` the data lives inside the API process, so run `POST /train-model` from `/docs` after starting the server.
+With `mongomock://` the data lives inside the API process, so the server loads the synthetic dataset and trains the model when it starts.
+
+### Admin account
+
+Loading data, training, and the index and query-plan routes are for admins. Sign up normally, then run this with the same `MONGODB_URI` as the server (Option B only):
+
+```bash
+python make_admin.py you@example.com
+```
+
+To call protected routes from `/docs`, copy the token from `POST /login` into **Authorize**.
+
+Set `SECRET_KEY` to a long random value. Without one the server uses a random key, so everyone is logged out when it restarts.
 
 ## API overview
 
 | Method | Path | Auth | Purpose |
 |---|---|---|---|
 | POST | `/signup`, `/login` | – | Create account / obtain token |
+| GET | `/health` | – | Server and database status |
 | GET | `/profile` | Bearer | Current user |
 | DELETE | `/account` | Bearer | Delete the caller's account and predictions (transactional on replica sets) |
-| GET | `/dashboard` | – | KPIs and charts |
-| GET | `/model` | – | Current model version, metrics, valid inputs |
+| GET | `/dashboard` | Bearer | KPIs and charts |
+| GET | `/model` | Bearer | Current model version, metrics, valid inputs |
 | POST | `/predict` | Bearer | Demand forecast for item, segment and month |
-| POST | `/load-dataset`, `/train-model` | – | Bootstrap data / retrain |
-| GET | `/aggregations/*`, `/indexes/info`, `/explain/query` | – | MongoDB aggregation, index and query-plan demos |
+| POST | `/load-dataset`, `/train-model` | Admin | Bootstrap data / retrain |
+| GET | `/aggregations/*` | Bearer | Sales figures from MongoDB aggregations |
+| GET | `/aggregations/predictions-by-model`, `/aggregations/top-users-predictions` | Admin | Usage across all users |
+| GET | `/indexes/info`, `/explain/query` | Admin | Index and query-plan demos |
+
+A route that is not listed in `PUBLIC_ROUTES` or `USER_ROUTES` (`backend/main.py`) is admin-only.
 
 ## Tests
 
@@ -93,7 +110,9 @@ The suite checks:
 - password hashing is salted
 - tampered tokens are rejected
 - input is validated
-- protected routes reject anonymous calls
+- every private route rejects anonymous calls, and every admin route rejects normal users
+- a new route is admin-only until it is listed
+- sign-up cannot create an admin, and published secret keys are never used
 - training and prediction work end to end
 - deleting an account only affects the caller
 
@@ -110,7 +129,6 @@ tests/     pytest suite
 
 ## Limitations and next steps
 
-- Training endpoints are unauthenticated. In production they should be admin-only.
 - Tokens are a minimal HMAC scheme from the standard library. A production system would use OAuth2/JWT with refresh tokens.
 - Dashboard charts are rendered server-side as images. A JS charting library would give interactivity.
 - A Docker Compose file with MongoDB would make setup a single command.
